@@ -4,9 +4,21 @@
   "publication_type": "report",
   "description": "<p>A manifesto and framework for the sustainable adoption of artificial intelligence. AI Resilience Debt (ARD) is the accumulated gap between the organizational capabilities and viable operating alternatives required to sustain AI-enabled activities within risk tolerance, and those actually retained as a consequence of AI adoption. This public edition includes the manifesto, case studies, nine dimensions, risk analysis, human resilience testing, economic model principles, a catalogue of 69 + 1 candidate metrics and a standards crosswalk. It is a conceptual proposal, not a validated standard.</p>",
   "creators": [
-    { "name": "García, Antonio" }
+    {
+      "name": "García, Antonio"
+    }
   ],
-  "keywords": ["artificial intelligence", "AI governance", "organizational resilience", "human oversight", "reversibility", "risk management", "NIST AI RMF"],
+  "keywords": [
+    "artificial intelligence",
+    "AI governance",
+    "organizational resilience",
+    "human oversight",
+    "reversibility",
+    "risk management",
+    "NIST AI RMF"
+  ],
   "language": "eng",
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "license": "other-closed",
+  "notes": "Copyright (c) 2026 Antonio García. All rights reserved. See LICENSE in the repository."
 }
