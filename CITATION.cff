@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "The AI Resilience Debt Manifesto"
+abstract: >-
+  A manifesto and framework for the sustainable adoption of artificial
+  intelligence. It defines AI Resilience Debt as the accumulated gap between
+  the organizational capabilities and viable operating alternatives required
+  to sustain AI-enabled activities within risk tolerance, and those actually
+  retained as a consequence of AI adoption, and proposes nine dimensions,
+  risk analysis, resilience testing, an economic model and a catalogue of
+  candidate metrics.
+type: report
+authors:
+  - family-names: "García"
+    given-names: "Antonio"
+version: "0.1.0"
+date-released: "2026-12-21"
+keywords:
+  - artificial intelligence
+  - AI governance
+  - organizational resilience
+  - human oversight
+  - reversibility
+  - risk management
+  - NIST AI RMF
