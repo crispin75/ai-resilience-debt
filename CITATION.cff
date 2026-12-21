@@ -14,6 +14,11 @@ authors:
   - family-names: "García"
     given-names: "Antonio"
 version: "0.1.0"
+doi: "10.5281/zenodo.25483354"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25483352"
+    description: "Concept DOI (all versions)"
 date-released: "2026-12-21"
 keywords:
   - artificial intelligence

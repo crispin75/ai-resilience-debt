@@ -1,5 +1,7 @@
 # The AI Resilience Debt Manifesto
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25483354.svg)](https://doi.org/10.5281/zenodo.25483354)
+
 *Maximize the value of AI without compromising the human and organizational capabilities needed to understand, govern, sustain and evolve that value.*
 
 **Version 0.1.0 · 21 December 2026 · Antonio García**
@@ -39,7 +41,9 @@ Conceptual and operational proposal under development. It is **not** a standard,
 
 ## How to cite
 
-See [CITATION.cff](CITATION.cff). Once archived, cite the Zenodo DOI of the release.
+García, A. (2026). *The AI Resilience Debt Manifesto* (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.25483354
+
+To cite all versions, use the concept DOI https://doi.org/10.5281/zenodo.25483352. See also [CITATION.cff](CITATION.cff).
 
 ## License
 
