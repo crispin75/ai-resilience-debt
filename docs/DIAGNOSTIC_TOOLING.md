@@ -1,6 +1,6 @@
 # Diagnostic tooling and data architecture
 
-> Part of *The AI Resilience Debt Manifesto* · v0.2.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
+> Part of *The AI Resilience Debt Manifesto* · v0.2.1 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
 
 ## 23. Tooling and data architecture
 

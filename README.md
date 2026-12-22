@@ -4,7 +4,7 @@
 
 *Maximize the value of AI without compromising the human and organizational capabilities needed to understand, govern, sustain and evolve that value.*
 
-**Version 0.2.0 · 22 December 2026 · Antonio García**
+**Version 0.2.1 · 22 December 2026 · Antonio García**
 
 **AI Resilience Debt (ARD)** is the accumulated gap between the organizational capabilities and viable operating alternatives required to sustain AI-enabled activities within risk tolerance, and the capabilities and alternatives actually retained as a consequence of AI adoption.
 

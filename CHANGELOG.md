@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.2.1] — 2026-12-22
+- Fix: the two normalization formulas in INDEX_CALIBRATION now use
+  `\mathrm{clip}` instead of `\operatorname{clip}`, which GitHub does not render.
+
 ## [0.2.0] — 2026-12-22
 - Complete edition: adds ARDI index design and calibration, allocation
   optimization, diagnostic tooling and data architecture, implementation
