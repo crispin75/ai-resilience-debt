@@ -11,13 +11,13 @@ ARDI should express distance from resilience requirements, not a universal safet
 For a benefit metric $`m`$ with target $`T`$ and lower bound $`L < T`$:
 
 ```math
-d = \operatorname{clip}\!\left(\frac{T - m}{T - L},\; 0,\; 1\right)
+d = \mathrm{clip}\left(\frac{T - m}{T - L},\; 0,\; 1\right)
 ```
 
 For a cost metric with target $`T`$ and upper bound $`U > T`$:
 
 ```math
-d = \operatorname{clip}\!\left(\frac{m - T}{U - T},\; 0,\; 1\right)
+d = \mathrm{clip}\left(\frac{m - T}{U - T},\; 0,\; 1\right)
 ```
 
  For variables with acceptable intervals, use distance from the interval. For binary requirements, 0 if demonstrated, 1 if unmet; unknown is reported separately.
