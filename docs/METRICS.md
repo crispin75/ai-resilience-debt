@@ -1,6 +1,6 @@
 # Metric catalogue
 
-> Part of *The AI Resilience Debt Manifesto* · v0.1.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
+> Part of *The AI Resilience Debt Manifesto* · v0.2.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
 
 ## 19. Metric catalogue: common protocol
 
@@ -8,17 +8,17 @@ The following 70 specifications retain the repository identifiers. Original metr
 
 ### Measurement rules
 
-•  Unit of analysis: process, component, domain, team or service; versioned inventory and documented criticality.
+- Unit of analysis: process, component, domain, team or service; versioned inventory and documented criticality.
 
-•  Define normal/alternative modes, permitted assistance, period, resources, quality thresholds and task mix. Compare equivalent conditions; adjust for complexity differences.
+- Define normal/alternative modes, permitted assistance, period, resources, quality thresholds and task mix. Compare equivalent conditions; adjust for complexity differences.
 
-•  Record numerator, denominator, unit, direction, date, source, owner, uncertainty and evidence status. A zero denominator is not applicable; missing data are unknown, not zero.
+- Record numerator, denominator, unit, direction, date, source, owner, uncertainty and evidence status. A zero denominator is not applicable; missing data are unknown, not zero.
 
-•  Use aggregate measures, intervals and sensitivity where possible. Protect employee information and avoid individual surveillance.
+- Use aggregate measures, intervals and sensitivity where possible. Protect employee information and avoid individual surveillance.
 
-•  Distinguish leading indicators (mentoring, coverage, validation), state indicators (skills, dependence) and consequences (losses, churn). Not all belong in ARDI.
+- Distinguish leading indicators (mentoring, coverage, validation), state indicators (skills, dependence) and consequences (losses, churn). Not all belong in ARDI.
 
-•  Targets and frequencies are adjusted by criticality. A critical veto is reported separately and is not offset by favorable indicators.
+- Targets and frequencies are adjusted by criticality. A critical veto is reported separately and is not offset by favorable indicators.
 
 ### Notation
 
@@ -28,7 +28,7 @@ w: approved criticality weight; I[condition]: 1 if satisfied, 0 otherwise; Q: qu
 
 #### B1-01  |  Human Knowledge Coverage
 
-**Human understanding coverage ·** 100 × Σ(wᵢ × I[verified understanding]) / Σwᵢ; %
+**Human understanding coverage ·** $`\mathrm{HKC} = 100 \times \dfrac{\sum_i w_i\,\mathbb{1}[\text{verified understanding}]_i}{\sum_i w_i}`$ (%)
 
 **Evidence / frequency:** Component inventory, explanation, diagnosis and safe change; quarterly and after relevant changes.
 
@@ -38,7 +38,7 @@ Antecedents: [3,5,12] coverage rather than debt narrative. Thematic traceability
 
 #### B1-02  |  Knowledge Redundancy
 
-**Knowledge redundancy ·** nᵢ = people with current independent competence per component; minimum and 10th percentile.
+**Knowledge redundancy ·** $`n_i`$ = people with current independent competence in component $`i`$; report $`\min_i n_i`$ and the 10th percentile $`P_{10}(n_i)`$.
 
 **Evidence / frequency:** Capability map and substitution test; monthly and upon turnover.
 
@@ -59,7 +59,7 @@ Antecedents: [3,12] adds time since evidence. Thematic traceability: GOVERN 1.5;
 
 #### B1-04  |  Architectural Ownership
 
-**Human architectural ownership ·** 100 × relevant decisions with a competent owner and verified rationale / relevant decisions.
+**Human architectural ownership ·** $`100 \times \dfrac{\text{relevant decisions with competent owner and verified rationale}}{\text{relevant decisions}}`$
 
 **Evidence / frequency:** ADR, alternative review and independent interview; per decision / quarterly.
 
@@ -69,17 +69,17 @@ Antecedents: [1,10] verifies capability, not assigned responsibility alone. Them
 
 #### B1-05  |  Knowledge Growth Ratio
 
-**Knowledge growth ·** gK/gR, growth rates of demonstrated and required knowledge units; also publish both rates and coverage K/R.
+**Knowledge growth ·** $`g_K / g_R`$, growth rates of demonstrated ($`K`$) and required ($`R`$) knowledge units; also publish both rates and coverage $`K/R`$.
 
 **Evidence / frequency:** Versioned inventory and tests; quarterly.
 
-**Interpretation:** If gR > 0, ≥1 suggests knowledge is keeping pace; if gR ≤ 0, report difference and coverage without ratio. Adjust for difficulty changes.
+**Interpretation:** If $`g_R > 0`$, $`\geq 1`$ suggests knowledge is keeping pace; if $`g_R \leq 0`$, report difference and coverage without ratio. Adjust for difficulty changes.
 
 Antecedents: [3,12] longitudinal divergence; report both terms. Thematic traceability: GOVERN 1.5; ISO 30401.
 
 #### B1-06  |  Intent Coverage
 
-**Intent coverage ·** 100 × decisions whose rationale, constraints and alternatives are understood / material decisions.
+**Intent coverage ·** $`100 \times \dfrac{\text{decisions whose rationale, constraints and alternatives are understood}}{\text{material decisions}}`$
 
 **Evidence / frequency:** ADR, requirements, interviews and change test; per change.
 
@@ -91,7 +91,7 @@ Antecedents: [3] operational coverage. Thematic traceability: GOVERN 1.4; ISO 30
 
 #### B2-01  |  Autonomous Resolution Rate
 
-**Autonomous resolution ·** 100 × representative tasks passed without the assistance being tested / valid tasks.
+**Autonomous resolution ·** $`100 \times \dfrac{\text{representative tasks passed without the assistance under test}}{\text{valid tasks}}`$
 
 **Evidence / frequency:** Stratified samples, rubric and time; quarterly.
 
@@ -101,7 +101,7 @@ Antecedents: [4] recurring organizational assessment. Thematic traceability: MAP
 
 #### B2-02  |  Skill Coverage
 
-**Skill coverage ·** 100 × Σ(wⱼ × I[demonstrated skill]) / Σwⱼ.
+**Skill coverage ·** $`100 \times \dfrac{\sum_j w_j\,\mathbb{1}[\text{demonstrated skill}]_j}{\sum_j w_j}`$
 
 **Evidence / frequency:** Role–skill matrix and evidence; quarterly.
 
@@ -111,7 +111,7 @@ Antecedents: [4,12] criticality and direct evidence. Thematic traceability: GOVE
 
 #### B2-03  |  Skill Decay Rate
 
-**Skill decay ·** [S(t₀) − S(t₁)] / (t₁ − t₀), rubric points per quarter.
+**Skill decay ·** $`\dfrac{S(t_0) - S(t_1)}{t_1 - t_0}`$, rubric points per quarter.
 
 **Evidence / frequency:** Equivalent tests, same profile and adjustments for difficulty changes; quarterly.
 
@@ -132,7 +132,7 @@ Antecedents: [4] recovery focus. Thematic traceability: GOVERN 2.2; ISO 30414; I
 
 #### B2-05  |  Reskilling Cost
 
-**Reskilling cost ·** Training hours × hourly cost + mentoring + materials + margin of genuinely displaced capacity, without double counting.
+**Reskilling cost ·** $`h_{\text{training}} \times c_{\text{hour}} + C_{\text{mentoring}} + C_{\text{materials}} + M_{\text{displaced}}`$, where $`M_{\text{displaced}}`$ is the margin of genuinely displaced capacity; without double counting.
 
 **Evidence / frequency:** Finance, training and time records; per plan / quarterly.
 
@@ -152,7 +152,7 @@ Antecedents: [5] time to replace knowledge. Thematic traceability: GOVERN 3.1; I
 
 #### B2-07  |  Junior Progression Rate
 
-**Junior progression ·** 100 × cohort members reaching the planned milestone / eligible people; supplement with time to milestone.
+**Junior progression ·** $`100 \times \dfrac{\text{cohort members reaching the planned milestone}}{\text{eligible people}}`$; supplement with time to milestone.
 
 **Evidence / frequency:** Junior–mid–senior rubrics, work samples and mentoring; semiannually.
 
@@ -162,7 +162,7 @@ Antecedents: [4,13] independent demonstration. Thematic traceability: GOVERN 2.2
 
 #### B2-08  |  Seniority Replacement Ratio
 
-**Seniority replacement ·** Newly qualified seniors (promotions + hires) / senior departures; by domain and period.
+**Seniority replacement ·** $`\dfrac{\text{newly qualified seniors (promotions + hires)}}{\text{senior departures}}`$; by domain and period.
 
 **Evidence / frequency:** HR and competence validation; rolling annual.
 
@@ -173,7 +173,7 @@ Antecedents: [12,13] succession exposure; zero departures reported separately. T
 
 #### B2-09  |  Experiential Learning Coverage
 
-**Experiential learning coverage ·** 100 × required experiences completed to criterion / required experiences, weighted by criticality.
+**Experiential learning coverage ·** $`100 \times \dfrac{\text{required experiences completed to criterion}}{\text{required experiences}}`$, weighted by criticality.
 
 **Evidence / frequency:** Experience catalogue: diagnosis, design, incidents, negotiation; quarterly.
 
@@ -183,7 +183,7 @@ Antecedents: [13] tracks learning pathways lost to automation. Thematic traceabi
 
 #### B2-10  |  Human Mentoring Exposure
 
-**Human mentoring exposure ·** Hours of active real work with qualified mentor / target hours; distribution by domain.
+**Human mentoring exposure ·** $`\dfrac{\text{hours of active real work with qualified mentor}}{\text{target hours}}`$; distribution by domain.
 
 **Evidence / frequency:** Pairing, shadowing and debrief sessions; monthly.
 
@@ -193,7 +193,7 @@ Antecedents: [13] exposure rather than nominal mentoring. Thematic traceability:
 
 #### B2-11  |  Knowledge Transfer Capacity
 
-**Knowledge transfer capacity ·** 100 × transfers resulting in verified recipient autonomy / planned transfers due.
+**Knowledge transfer capacity ·** $`100 \times \dfrac{\text{transfers resulting in verified recipient autonomy}}{\text{planned transfers due}}`$
 
 **Evidence / frequency:** Teach-back test and subsequent execution; quarterly.
 
@@ -205,7 +205,7 @@ Antecedents: [12,14] effectiveness rather than documentation count. Thematic tra
 
 #### B3-01  |  Motivation Gap
 
-**Motivation gap ·** Mean intrinsic motivation score with AI − mean in alternative mode, on agreed scale.
+**Motivation gap ·** $`\bar{M}_{\text{AI}} - \bar{M}_{\text{alt}}`$, mean intrinsic motivation score with AI minus mean in alternative mode, on agreed scale.
 
 **Evidence / frequency:** Brief paired anonymous survey; per exercise / semiannually.
 
@@ -215,7 +215,7 @@ Antecedents: [6] organizational transition assessment. Thematic traceability: SP
 
 #### B3-02  |  Satisfaction Gap
 
-**Satisfaction gap ·** Difference in job satisfaction between modes, in points on a stable scale.
+**Satisfaction gap ·** $`\bar{J}_{\text{AI}} - \bar{J}_{\text{alt}}`$, difference in job satisfaction between modes, in points on a stable scale.
 
 **Evidence / frequency:** Aggregated paired surveys and interviews; per transition.
 
@@ -225,7 +225,7 @@ Antecedents: [6,7] contingency-specific. Thematic traceability: SPACE; ISO 30414
 
 #### B3-03  |  Routine Work Exposure
 
-**Resumed routine work exposure ·** 100 × fallback hours on previously automated routine tasks / total fallback hours.
+**Resumed routine work exposure ·** $`100 \times \dfrac{\text{fallback hours on previously automated routine tasks}}{\text{total fallback hours}}`$
 
 **Evidence / frequency:** Task taxonomy, observation and workload; per exercise.
 
@@ -235,7 +235,7 @@ Antecedents: [6] practical transition load. Thematic traceability: ISO 30414; SP
 
 #### B3-04  |  Employee Retention at Risk
 
-**Employee retention at risk ·** Σ[P(departure given transition) − P(departure given baseline)] across cohort; expected people.
+**Employee retention at risk ·** $`\sum_{k \in \text{cohort}} \big[P(\text{departure}_k \mid \text{transition}) - P(\text{departure}_k \mid \text{baseline})\big]`$; expected people.
 
 **Evidence / frequency:** Aggregate cohort model, retention data and scenarios; semiannually.
 
@@ -257,7 +257,7 @@ Antecedents: [4,6] joint recovery. Thematic traceability: ISO 22301; ISO 30414; 
 
 #### B4-01  |  AI Productivity Gain
 
-**AI productivity gain ·** 100 × (Q_AI/H_AI − Q_base/H_base)/(Q_base/H_base), Q = accepted output.
+**AI productivity gain ·** $`100 \times \dfrac{Q_{\text{AI}}/H_{\text{AI}} - Q_{\text{base}}/H_{\text{base}}}{Q_{\text{base}}/H_{\text{base}}}`$, where $`Q`$ = accepted output and $`H`$ = hours.
 
 **Evidence / frequency:** Comparable output units, total hours including review and rework; monthly.
 
@@ -267,7 +267,7 @@ Antecedents: [7,8] established outcome, contextual baseline. Thematic traceabili
 
 #### B4-02  |  AI Productivity Dependency
 
-**Productivity dependency ·** 100 × (Q_normal − Q_alt)/Q_normal for equal period and resources.
+**Productivity dependency ·** $`100 \times \dfrac{Q_{\text{normal}} - Q_{\text{alt}}}{Q_{\text{normal}}}`$ for equal period and resources.
 
 **Evidence / frequency:** Alternative-mode exercise, accepted output; quarterly.
 
@@ -277,7 +277,7 @@ Antecedents: [8] counterfactual dependence. Thematic traceability: ISO 22301; DO
 
 #### B4-03  |  Quality Dependency Index
 
-**Quality dependency ·** q_normal − q_alt on predefined scale; also report relative gap if denominator valid.
+**Quality dependency ·** $`q_{\text{normal}} - q_{\text{alt}}`$ on predefined scale; also report relative gap if denominator valid.
 
 **Evidence / frequency:** Blind evaluation, defects or scores, distributions; per exercise.
 
@@ -288,7 +288,7 @@ Antecedents: [7,8] dependence not absolute quality. Thematic traceability: ISO/I
 
 #### B4-04  |  Delivery Time Dependency
 
-**Delivery time dependency ·** T_alt/T_normal and difference in hours/days; median and p90.
+**Delivery time dependency ·** $`T_{\text{alt}} / T_{\text{normal}}`$ and difference in hours/days; median and p90.
 
 **Evidence / frequency:** Delivery traces and service classes; monthly / per exercise.
 
@@ -298,7 +298,7 @@ Antecedents: [8] scenario-conditioned. Thematic traceability: DORA Metrics; ITIL
 
 #### B4-05  |  Human Validation Gap
 
-**Human validation gap ·** Required hours of competent review − effective available hours per period.
+**Human validation gap ·** $`H_{\text{review}}^{\text{required}} - H_{\text{review}}^{\text{available}}`$, competent review hours per period.
 
 **Evidence / frequency:** Backlog, criticality and actual review time; weekly.
 
@@ -308,7 +308,7 @@ Antecedents: [1,10] supervision throughput. Thematic traceability: GOVERN 3.1; A
 
 #### B4-06  |  Productivity Ratchet Index
 
-**Productivity ratchet index ·** Committed demand / sustainable capacity of alternative mode, for equal period and quality.
+**Productivity ratchet index ·** $`\dfrac{\text{committed demand}}{\text{sustainable capacity}_{\text{alt}}}`$, for equal period and quality.
 
 **Evidence / frequency:** Budget, pipeline, SLA and BIA; monthly.
 
@@ -330,7 +330,7 @@ Antecedents: [1,11] human capability recovery. Thematic traceability: ISO 22301;
 
 #### B5-02  |  Minimum Viable Business Capacity
 
-**Minimum viable capacity ·** Q_min in accepted units per period, q_min and tolerable duration; threshold set by BIA.
+**Minimum viable capacity ·** $`Q_{\min}`$ in accepted units per period, $`q_{\min}`$ and tolerable duration; threshold set by BIA.
 
 **Evidence / frequency:** Map of obligations and dependencies, finance; annually / relevant change.
 
@@ -340,7 +340,7 @@ Antecedents: [11] AI-contingency application. Thematic traceability: ISO 22301; 
 
 #### B5-03  |  Degraded Mode Capacity
 
-**Degraded-mode capacity ·** 100 × sustainable Q_alt at q_min / Q_normal; verify Q_alt ≥ Q_min.
+**Degraded-mode capacity ·** $`100 \times \dfrac{Q_{\text{alt}}\big|_{q \,\geq\, q_{\min}}}{Q_{\text{normal}}}`$ (sustainable); verify $`Q_{\text{alt}} \geq Q_{\min}`$.
 
 **Evidence / frequency:** Load and quality tests over agreed duration; semiannually.
 
@@ -350,7 +350,7 @@ Antecedents: [11] demonstrated mode capacity. Thematic traceability: ISO 22301; 
 
 #### B5-04  |  AI Provider Concentration
 
-**AI provider concentration ·** HHI = Σsᵢ² of criticality-weighted exposure; also common-cause groups.
+**AI provider concentration ·** $`\mathrm{HHI} = \sum_i s_i^2`$, with $`s_i`$ the criticality-weighted exposure share of provider $`i`$; also common-cause groups.
 
 **Evidence / frequency:** Map of providers, foundation models, regions, identity, data and infrastructure; quarterly.
 
@@ -371,7 +371,7 @@ Antecedents: [1,11] verified substitutability. Thematic traceability: ISO 22301;
 
 #### B5-06  |  Human Resilience Test Pass Rate
 
-**Human resilience test pass rate ·** 100 × valid exercises passed / valid exercises executed; report plan coverage separately.
+**Human resilience test pass rate ·** $`100 \times \dfrac{\text{valid exercises passed}}{\text{valid exercises executed}}`$; report plan coverage separately.
 
 **Evidence / frequency:** Protocols, evidence, incidents and retests; quarterly.
 
@@ -381,7 +381,7 @@ Antecedents: [11] human capability testing. Thematic traceability: NIST MEASURE 
 
 #### B5-07  |  Independent Validation Coverage
 
-**Independent validation ·** 100 × critical outputs verifiable by a demonstrated independent mechanism / required critical outputs.
+**Independent validation ·** $`100 \times \dfrac{\text{critical outputs verifiable by a demonstrated independent mechanism}}{\text{required critical outputs}}`$
 
 **Evidence / frequency:** Tests, oracles, expert review and dependencies; per change / monthly.
 
@@ -393,7 +393,7 @@ Antecedents: [1,10] effective independence. Thematic traceability: NIST MEASURE;
 
 #### B6-01  |  Customer Expectation Gap
 
-**Expectation gap ·** Expected − deliverable vector in alternative mode: volume, quality, time, reliability.
+**Expectation gap ·** $`\mathbf{e} - \mathbf{d}_{\text{alt}}`$, expected minus deliverable vector in alternative mode: volume, quality, time, reliability.
 
 **Evidence / frequency:** SLA, interviews, surveys, documented expectations; quarterly.
 
@@ -403,7 +403,7 @@ Antecedents: [15] contingency expectation disconfirmation. Thematic traceability
 
 #### B6-02  |  Internal Satisfaction at Risk
 
-**Internal satisfaction at risk ·** Expected internal ΔCSAT under scenario versus normal; interval and affected volume.
+**Internal satisfaction at risk ·** Expected internal $`\Delta\mathrm{CSAT}`$ under scenario versus normal; interval and affected volume.
 
 **Evidence / frequency:** Surveys of consuming departments and service models; per exercise.
 
@@ -413,7 +413,7 @@ Antecedents: [15] internal consumers. Thematic traceability: ISO 9001; ITIL.
 
 #### B6-03  |  External Satisfaction at Risk
 
-**External satisfaction at risk ·** ΔCSAT/NPS or other predefined measure, with explicit scenario and horizon.
+**External satisfaction at risk ·** $`\Delta\mathrm{CSAT}`$, $`\Delta\mathrm{NPS}`$ or other predefined measure, with explicit scenario and horizon.
 
 **Evidence / frequency:** Surveys, customer experience and service tests; quarterly.
 
@@ -424,7 +424,7 @@ Antecedents: [15] AI dependence. Thematic traceability: ISO 9001; ITIL; NIST MAP
 
 #### B6-04  |  SLA Breach Probability
 
-**SLA breach probability ·** P(lead time > deadline or quality < minimum or another contractual condition breached) under scenario.
+**SLA breach probability ·** $`P\big(T_{\text{lead}} > T_{\text{deadline}} \;\lor\; q < q_{\min} \;\lor\; \text{other contractual breach}\big)`$ under scenario.
 
 **Evidence / frequency:** SLA, queues, load data and simulation; monthly.
 
@@ -434,7 +434,7 @@ Antecedents: [11] AI-specific stress conditions. Thematic traceability: ITIL; IS
 
 #### B6-05  |  Customer Retention at Risk
 
-**Customer retention at risk ·** Σ[P(churn given scenario) − P(churn given normal)] across exposed customers.
+**Customer retention at risk ·** $`\sum_{c} \big[P(\text{churn}_c \mid \text{scenario}) - P(\text{churn}_c \mid \text{normal})\big]`$ across exposed customers $`c`$.
 
 **Evidence / frequency:** Calibrated churn models, cohorts and contracts; quarterly.
 
@@ -456,7 +456,7 @@ Antecedents: [16] avoid overlap with churn and revenue. Thematic traceability: C
 
 #### B7-01  |  Competitive Capacity Gap
 
-**Competitive capacity gap ·** Own Q_alt − comparable competitor Q_alt, adjusted for quality and segment.
+**Competitive capacity gap ·** $`Q_{\text{alt}}^{\text{own}} - Q_{\text{alt}}^{\text{competitor}}`$, adjusted for quality and segment.
 
 **Evidence / frequency:** Benchmarks, public evidence and scenarios; quarterly.
 
@@ -466,7 +466,7 @@ Antecedents: [8,16] comparative resilience. Thematic traceability: COBIT; DORA M
 
 #### B7-02  |  Win Rate Dependency
 
-**Win rate dependency ·** p_win normal − p_win alternative, adjusted for mix, price and competition.
+**Win rate dependency ·** $`p_{\text{win}}^{\text{normal}} - p_{\text{win}}^{\text{alt}}`$, adjusted for mix, price and competition.
 
 **Evidence / frequency:** Comparable bid history or retrospective experiments; quarterly.
 
@@ -476,7 +476,7 @@ Antecedents: [16] calibrated commercial dependence. Thematic traceability: COSO 
 
 #### B7-03  |  Market Share at Risk
 
-**Market share at risk ·** Expected Δ market share in percentage points under scenario versus baseline.
+**Market share at risk ·** Expected $`\Delta`$ market share in percentage points under scenario versus baseline.
 
 **Evidence / frequency:** Demand, competitor and capacity model; semiannually.
 
@@ -497,7 +497,7 @@ Antecedents: [11] market recovery extension. Thematic traceability: ISO 22301; C
 
 #### B7-05  |  Crisis Opportunity Value
 
-**Crisis opportunity value ·** Σ incremental margin of capturable demand − additional acquisition/service costs.
+**Crisis opportunity value ·** $`\sum \text{incremental margin of capturable demand} - \text{additional acquisition/service costs}`$
 
 **Evidence / frequency:** Displaced-demand, capacity and constraint scenarios; semiannually.
 
@@ -519,7 +519,7 @@ Antecedents: [8] autonomy and adaptability context. Thematic traceability: DORA 
 
 #### B8-01  |  Revenue at Risk
 
-**Revenue at risk ·** Σ revenue exposed under scenario; distinguish gross amount and expected reduction.
+**Revenue at risk ·** $`\sum \text{revenue exposed under scenario}`$; distinguish gross amount and expected reduction.
 
 **Evidence / frequency:** Contracts, pipeline and billing; per scenario.
 
@@ -529,7 +529,7 @@ Antecedents: [16] AI dependency exposure. Thematic traceability: COSO ERM; FAIR 
 
 #### B8-02  |  Margin at Risk
 
-**Margin at risk ·** Baseline contribution margin − scenario margin, by horizon.
+**Margin at risk ·** $`\mathrm{CM}_{\text{baseline}} - \mathrm{CM}_{\text{scenario}}`$ (contribution margin), by horizon.
 
 **Evidence / frequency:** Volume, award, avoidable and variable cost model; per scenario.
 
@@ -539,7 +539,7 @@ Antecedents: [16] economic consequence. Thematic traceability: FAIR (adaptation)
 
 #### B8-03  |  Annual Expected Loss
 
-**Annual expected loss ·** E[L_year]; for independent additive events, Σ λⱼ × E[Mⱼ].
+**Annual expected loss ·** $`\mathbb{E}[L_{\text{year}}]`$; for independent additive events, $`\sum_j \lambda_j\,\mathbb{E}[M_j]`$, with $`\lambda_j`$ the annual frequency and $`M_j`$ the loss magnitude of event $`j`$.
 
 **Evidence / frequency:** Calibrated frequencies and magnitudes, uncertainty; quarterly.
 
@@ -549,7 +549,7 @@ Antecedents: [16] ARD scenario application. Thematic traceability: Open FAIR; IS
 
 #### B8-04  |  AI Resilience Debt at Risk
 
-**AI resilience debt at risk ·** E[L_without adequate controls − L_with adequate controls] or distribution by scenario.
+**AI resilience debt at risk ·** $`\mathbb{E}\big[L_{\text{without adequate controls}} - L_{\text{with adequate controls}}\big]`$ or distribution by scenario.
 
 **Evidence / frequency:** Paired counterfactual, causal map and costs; quarterly.
 
@@ -559,7 +559,7 @@ Antecedents: [16] attribution and counterfactual. Thematic traceability: Open FA
 
 #### B8-05  |  Value at Risk
 
-**Value at Risk ·** VaR_α(L) = α quantile of losses for declared horizon.
+**Value at Risk ·** $`\mathrm{VaR}_\alpha(L) = \inf\{\ell : P(L \leq \ell) \geq \alpha\}`$, the $`\alpha`$ quantile of losses for the declared horizon.
 
 **Evidence / frequency:** Loss distribution, Monte Carlo and validation; quarterly.
 
@@ -570,7 +570,7 @@ Antecedents: [16] tail distribution application. Thematic traceability: Financia
 
 #### B8-06  |  Expected Shortfall
 
-**Expected Shortfall ·** Mean of the worst 1−α tail of distribution; quantile integral if discontinuities exist.
+**Expected Shortfall ·** $`\mathrm{ES}_\alpha(L) = \dfrac{1}{1-\alpha}\int_\alpha^1 \mathrm{VaR}_u(L)\,du`$, the mean of the worst $`1-\alpha`$ tail (valid also with discontinuities).
 
 **Evidence / frequency:** Simulation and sensitivity tests; quarterly.
 
@@ -580,7 +580,7 @@ Antecedents: [16] tail severity. Thematic traceability: Financial risk managemen
 
 #### B8-07  |  Liquidity at Risk
 
-**Liquidity at risk ·** Distribution of F = max_t(0, −available cash(t)) and its quantile; €.
+**Liquidity at risk ·** Distribution of $`F = \max_t\big(0,\, -C(t)\big)`$, where $`C(t)`$ is available cash, and its quantile; €.
 
 **Evidence / frequency:** Dated cash flows, genuinely available financing and obligations; quarterly.
 
@@ -590,7 +590,7 @@ Antecedents: [16] cash-flow timing matters. Thematic traceability: COSO ERM; str
 
 #### B8-08  |  Probability of Ruin
 
-**Probability of ruin ·** P(F > 0 without viable additional financing) over declared horizon.
+**Probability of ruin ·** $`P(F > 0 \mid \text{no viable additional financing})`$ over declared horizon.
 
 **Evidence / frequency:** Cash simulation, credit, covenants and shocks; quarterly.
 
@@ -600,7 +600,7 @@ Antecedents: [16] explicit liquidity model. Thematic traceability: COSO ERM; str
 
 #### B8-09  |  Resilience ROI
 
-**Resilience ROI ·** (PV avoided losses + PV incremental opportunity − PV incremental control costs)/PV control costs.
+**Resilience ROI ·** $`\dfrac{\mathrm{PV}_{\text{avoided losses}} + \mathrm{PV}_{\text{incr. opportunity}} - \mathrm{PV}_{\text{incr. control costs}}}{\mathrm{PV}_{\text{control costs}}}`$
 
 **Evidence / frequency:** Alternative comparison, horizon and discounting; per decision.
 
@@ -610,7 +610,7 @@ Antecedents: [16] avoided loss and opportunity value. Thematic traceability: ISO
 
 #### B8-10  |  Resilience-adjusted ROI
 
-**Resilience-adjusted ROI ·** (PV AI benefits − PV AI/control costs − PV residual losses)/PV defined investment/costs.
+**Resilience-adjusted ROI ·** $`\dfrac{\mathrm{PV}_{\text{AI benefits}} - \mathrm{PV}_{\text{AI/control costs}} - \mathrm{PV}_{\text{residual losses}}}{\mathrm{PV}_{\text{defined investment/costs}}}`$
 
 **Evidence / frequency:** Business case with comparable scenarios; quarterly.
 
@@ -622,7 +622,7 @@ Antecedents: [16] comparable alternatives. Thematic traceability: NIST MANAGE 2;
 
 #### B9-01  |  AI Resilience Debt Index (ARDI)
 
-**ARDI index ·** 100 × weighted mean of eligible normalized gaps, only after calibration; vector and vetoes separately.
+**ARDI index ·** $`\mathrm{ARDI} = 100 \times \dfrac{\sum_i w_i d_i}{\sum_i w_i}`$ over eligible normalized gaps $`d_i`$, only after calibration; vector and vetoes reported separately.
 
 **Evidence / frequency:** Metric, target and version register; quarterly.
 
@@ -652,7 +652,7 @@ Antecedents: [3,16] business and capability costs. Thematic traceability: ISO 23
 
 #### B9-04  |  AI Resilience Debt Accumulation Rate
 
-**ARD accumulation ·** Σ new gaps + worsening of existing gaps during period, in comparable units or euros.
+**ARD accumulation ·** $`\sum \text{new gaps} + \sum \text{worsening of existing gaps}`$ during period, in comparable units or euros.
 
 **Evidence / frequency:** Versioned gap register and scope changes; monthly.
 
@@ -663,7 +663,7 @@ Antecedents: [3] longitudinal stock-flow view. Thematic traceability: GOVERN 1.5
 
 #### B9-05  |  AI Resilience Debt Repayment Rate
 
-**ARD repayment ·** Σ verified reduction in existing gaps during period, in same unit as accumulation.
+**ARD repayment ·** $`\sum \text{verified reduction in existing gaps}`$ during period, in same unit as accumulation.
 
 **Evidence / frequency:** Closure with evidence and retest; monthly.
 
@@ -673,7 +673,7 @@ Antecedents: [3] evidence-based closure. Thematic traceability: NIST MANAGE; ISO
 
 #### B9-06  |  Human Task Allocation Ratio
 
-**Human-led work ratio ·** Human-led hours or equivalent units / total, by stratum; declare unit.
+**Human-led work ratio ·** $`\dfrac{\text{human-led hours or equivalent units}}{\text{total}}`$, by stratum; declare unit.
 
 **Evidence / frequency:** Backlog and work-mode records; weekly.
 
@@ -683,7 +683,7 @@ Antecedents: [4,10] risk-driven assignment. Thematic traceability: GOVERN 3.1; I
 
 #### B9-07  |  Stratified Task Coverage
 
-**Stratified task coverage ·** 100 × Σ(w_s × I[sufficient human practice in s]) / Σw_s.
+**Stratified task coverage ·** $`100 \times \dfrac{\sum_s w_s\,\mathbb{1}[\text{sufficient human practice in } s]}{\sum_s w_s}`$
 
 **Evidence / frequency:** Domain, type, size, difficulty and criticality taxonomy; monthly.
 
@@ -704,7 +704,7 @@ Antecedents: [1,16] applied to capability erosion. Thematic traceability: ISO 31
 
 #### B9-09  |  Optimal Automation Ratio
 
-**Optimal automation ratio ·** x* = argmax discounted expected value, subject to constraints; report by stratum.
+**Optimal automation ratio ·** $`x^* = \arg\max_x\; \mathbb{E}\big[\text{discounted value}(x)\big]`$, subject to constraints; report by stratum.
 
 **Evidence / frequency:** Calibrated model, scenarios, capacity and tests; quarterly.
 
@@ -714,7 +714,7 @@ Antecedents: [1,16] optimization target, not directly observed KPI. Thematic tra
 
 #### B9-10  |  Human Challenge Effectiveness
 
-**Human challenge effectiveness ·** TP/(TP+FN) for seeded incorrect recommendations; FP/(FP+TN) separately.
+**Human challenge effectiveness ·** $`\dfrac{TP}{TP + FN}`$ (detection) for seeded incorrect recommendations; $`\dfrac{FP}{FP + TN}`$ (false alarms) reported separately.
 
 **Evidence / frequency:** Blind exercises with correct and incorrect cases and rationale; quarterly.
 
@@ -724,7 +724,7 @@ Antecedents: [10,17] actual behavior rather than nominal oversight. Thematic tra
 
 #### B9-11  |  Human Override Authority
 
-**Human override authority ·** 100 × critical scenarios with correct and timely intervention / scenarios requiring it.
+**Human override authority ·** $`100 \times \dfrac{\text{critical scenarios with correct and timely intervention}}{\text{scenarios requiring it}}`$
 
 **Evidence / frequency:** Stop, reversal or containment test, permissions and timing; quarterly.
 
@@ -734,7 +734,7 @@ Antecedents: [10] exercised authority. Thematic traceability: GOVERN 3.2; AI Act
 
 #### B9-12  |  Risk Escalation Effectiveness
 
-**Risk escalation effectiveness ·** 100 × justified alerts with appropriate response within deadline / valid justified alerts.
+**Risk escalation effectiveness ·** $`100 \times \dfrac{\text{justified alerts with appropriate response within deadline}}{\text{valid justified alerts}}`$
 
 **Evidence / frequency:** Escalation, decision and follow-up exercises; quarterly.
 

@@ -1,6 +1,6 @@
 # Human Resilience Testing
 
-> Part of *The AI Resilience Debt Manifesto* · v0.1.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
+> Part of *The AI Resilience Debt Manifesto* · v0.2.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
 
 ## 12. Human Resilience Tests
 
@@ -12,7 +12,7 @@
 | Intervention | Correct stop/reversal/containment within tolerance window. |
 | Escalation | Justified alert receives a response and owner in time. |
 | Replace model/provider | Minimum service and quality restored and independently checked. |
-| Degraded mode | Qalt ≥ Qmin and qalt ≥ qmin throughout defined duration. |
+| Degraded mode | $`Q_{\text{alt}} \geq Q_{\min}`$ and $`q_{\text{alt}} \geq q_{\min}`$ throughout defined duration. |
 | Transfer to junior | Teach-back, exercise without mentor and demonstrated autonomy. |
 | Cross-cutting change | Impacts, alternatives and reasoned modification by qualified seniors. |
 | Frame ambiguous problem (EXP) | Blind rubric for hypotheses, scope, constraints and success criteria. |

@@ -1,6 +1,6 @@
 # Framework
 
-> Part of *The AI Resilience Debt Manifesto* · v0.1.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
+> Part of *The AI Resilience Debt Manifesto* · v0.2.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
 
 ## 04. The nine dimensions
 
@@ -38,9 +38,21 @@ AI adoption changes both the supply of capabilities and business demand. It can 
 
 ### Stock-and-flow model
 
-Let D(t) be a vector of comparable gaps relative to risk-based targets. D(t+1) = D(t) + new gaps + worsening − verified closures, plus an explicit term for changes in scope or target. Each cause remains traceable. Aggregation is possible only in compatible units or by restoration cost.
+Let $`\mathbf{D}(t)`$ be a vector of comparable gaps relative to risk-based targets:
 
-At the skill level, K(t+1) = K(t) + learning + transfer + recruitment − skill decay − departures. Transfer preserves organizational capability when it increases the number of people able to exercise it independently, even if it creates no new skill. The coefficients are empirical, not universal constants.
+```math
+\mathbf{D}(t+1) = \mathbf{D}(t) + \text{new gaps} + \text{worsening} - \text{verified closures} + \Delta_{\text{scope/target}}
+```
+
+with an explicit term for changes in scope or target. Each cause remains traceable. Aggregation is possible only in compatible units or by restoration cost.
+
+At the skill level:
+
+```math
+K(t+1) = K(t) + \text{learning} + \text{transfer} + \text{recruitment} - \text{skill decay} - \text{departures}
+```
+
+ Transfer preserves organizational capability when it increases the number of people able to exercise it independently, even if it creates no new skill. The coefficients are empirical, not universal constants.
 
 *The hypothesis is not that AI necessarily creates more defects: risk may grow because an organization takes longer to detect, contain or recover from any defect.*
 
@@ -80,7 +92,7 @@ Illustrative human-led work allocations from earlier drafts. These are neither u
 
 ### Sampling rules
 
-Define strata s = domain × type × size × difficulty × criticality. In each window select representative real work; for rare and critical strata, use simulations. Assign according to skill needs, seniority and mentoring. Measure hours or equivalent units, not raw ticket counts. Review the distribution when technology or staff turnover changes.
+Define strata $`s = \text{domain} \times \text{type} \times \text{size} \times \text{difficulty} \times \text{criticality}`$. In each window select representative real work; for rare and critical strata, use simulations. Assign according to skill needs, seniority and mentoring. Measure hours or equivalent units, not raw ticket counts. Review the distribution when technology or staff turnover changes.
 
 Modes: AI-led (a person is accountable for the result, AI performs most work); human-led (a person frames, reasons and executes decisions, with AI assisting within limits); guided learning (a junior performs and explains work with a senior's support); independent test (the AI being evaluated is withdrawn). Record mode, scope, evidence and success criterion. Independent testing does not mean banning AI in normal work.
 
@@ -118,7 +130,7 @@ Experimental research suggests that returning from assisted tasks to individual 
 
 ### Projection of generational continuity
 
-With 100 seniors, 10% annual departures and no replacements, S(t)=100 × 0.9^t. Approximately 35 remain after ten years. With ten qualified additions at the end of each year, the simplified model maintains 100. Training has a lag: model cohorts, progression probabilities and specialties.
+With 100 seniors, 10% annual departures and no replacements, $`S(t) = 100 \times 0.9^{t}`$. Approximately 35 remain after ten years. With ten qualified additions at the end of each year, the simplified model maintains 100. Training has a lag: model cohorts, progression probabilities and specialties.
 
 | **Year** | **0** | **2** | **4** | **6** | **8** | **10** |
 |---|---|---|---|---|---|---|

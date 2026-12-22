@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.0] — 2026-12-22
+- Complete edition: adds ARDI index design and calibration, allocation
+  optimization, diagnostic tooling and data architecture, implementation
+  playbook, and differentiation, adoption and investment case.
+- All formulas rewritten in LaTeX (rendered on GitHub).
+
 ## [0.1.0] — 2026-12-21
 - First public edition: manifesto, case studies, framework, risk analysis,
   resilience testing, economic model (principles), metric catalogue,

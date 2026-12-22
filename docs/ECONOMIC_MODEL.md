@@ -1,6 +1,6 @@
 # Economic model (principles)
 
-> Part of *The AI Resilience Debt Manifesto* · v0.1.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
+> Part of *The AI Resilience Debt Manifesto* · v0.2.0 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
 
 ## 13. Economic model: principal, interest and ROI
 
@@ -10,14 +10,14 @@ Compare alternative strategies using the same horizon, quality, scope, demand an
 |---|---|
 | ARD principal | Minimum feasible incremental cost of closing current gaps to targets. Not necessarily an accounting liability. |
 | ARD interest | Recurring additional cost attributable to persistent gaps (rework, adaptation, lost efficiency). |
-| Annual expected loss | E[L]; for independent additive events, Σ frequency × mean loss. |
-| NPV of strategy x | Σ (benefits_t − costs_t − expected residual losses_t)/(1+r)^t. Include investment t=0. |
-| Resilience ROI | (PV avoided losses + PV incremental opportunity − PV additional controls) / PV additional controls. |
-| Adjusted AI ROI | (PV AI benefits − PV AI and resilience costs − PV residual losses) / PV defined costs or investment. |
+| Annual expected loss | $`\mathbb{E}[L]`$; for independent additive events, $`\sum_j \lambda_j\,\mathbb{E}[M_j]`$ (frequency × mean loss). |
+| NPV of strategy x | $`\mathrm{NPV}_x = \sum_t \dfrac{B_t - C_t - \mathbb{E}[L^{\text{res}}_t]}{(1+r)^t}`$; include investment at $`t = 0`$. |
+| Resilience ROI | $`\dfrac{\mathrm{PV}_{\text{avoided losses}} + \mathrm{PV}_{\text{incr. opportunity}} - \mathrm{PV}_{\text{add. controls}}}{\mathrm{PV}_{\text{add. controls}}}`$ |
+| Adjusted AI ROI | $`\dfrac{\mathrm{PV}_{\text{AI benefits}} - \mathrm{PV}_{\text{AI + resilience costs}} - \mathrm{PV}_{\text{residual losses}}}{\mathrm{PV}_{\text{defined costs or investment}}}`$ |
 
 ### Simple break-even example
 
-A possible annual event has probability p = 10%, with a €3m loss without the control and €0.5m with the control. Additional recurring investment is €150,000/year. Expected avoided loss: 0.10 × €2.5m = €250,000. Net benefit: €100,000; annual ROI: 66.7%. Threshold p* = 150,000 / 2,500,000 = 6%.
+A possible annual event has probability p = 10%, with a €3m loss without the control and €0.5m with the control. Additional recurring investment is €150,000/year. Expected avoided loss: 0.10 × €2.5m = €250,000. Net benefit: €100,000; annual ROI: 66.7%. Threshold $`p^* = 150{,}000 / 2{,}500{,}000 = 6\%`$.
 
 | **Annual p** | **Avoided loss** | **Net benefit** | **ROI** |
 |---|---|---|---|
@@ -95,19 +95,19 @@ Maximizing average benefit is not enough. For each alternative, simulate scenari
 
 ### Reproducible simulation: proposed design
 
-•  1. Set horizon, currency, discount rate and assets; document historical data and expert ranges.
+- 1. Set horizon, currency, discount rate and assets; document historical data and expert ranges.
 
-•  2. Sample frequencies and magnitudes; condition duration and loss on proven capabilities. Introduce common provider, infrastructure, market and workforce factors.
+- 2. Sample frequencies and magnitudes; condition duration and loss on proven capabilities. Introduce common provider, infrastructure, market and workforce factors.
 
-•  3. Update the stock of skills and commitments each period; apply allocation rules and alternative operating modes.
+- 3. Update the stock of skills and commitments each period; apply allocation rules and alternative operating modes.
 
-•  4. Calculate losses without duplicate items, net value and time-specific cash: C(t)=C(t−1)+receipts−payments+available financing.
+- 4. Calculate losses without duplicate items, net value and time-specific cash $`C(t) = C(t-1) + \text{receipts} - \text{payments} + \text{available financing}`$.
 
-•  5. Repeat with recorded random seeds and check convergence. Estimate E[L], VaRα, ESα, maximum cash deficit and probability of a shortfall without additional financing.
+- 5. Repeat with recorded random seeds and check convergence. Estimate E[L], VaRα, ESα, maximum cash deficit and probability of a shortfall without additional financing.
 
-•  6. Perform sensitivity analysis, adverse scenarios and paired comparisons between strategies; review assumptions with finance and risk teams.
+- 6. Perform sensitivity analysis, adverse scenarios and paired comparisons between strategies; review assumptions with finance and risk teams.
 
-VaRα is the loss quantile; Expected Shortfall summarizes the severity of the tail beyond that quantile. The maximum funding gap per path is max_t(0, −C(t)). The probability of a cash shortfall is not legally equivalent to the probability of bankruptcy; insolvency depends on obligations, assets, refinancing and applicable law.
+$`\mathrm{VaR}_\alpha`$ is the loss quantile; Expected Shortfall summarizes the severity of the tail beyond that quantile. The maximum funding gap per path is $`\max_t\big(0,\, -C(t)\big)`$. The probability of a cash shortfall is not legally equivalent to the probability of bankruptcy; insolvency depends on obligations, assets, refinancing and applicable law.
 
 ### Incremental investment and alternatives
 
