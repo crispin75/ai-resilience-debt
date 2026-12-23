@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.0] — 2026-12-23
+- Every page rewritten in plain language, with summaries, explanations and
+  worked examples. The principles, metric definitions and formulas are the same.
+- Navigation: a menu at the top of every page, page contents, previous/next
+  links, and clickable references and metric codes.
+- The metric catalogue is now split into one page per block.
+- New glossary, and a new README that suggests where to start.
+
 ## [0.2.1] — 2026-12-22
 - Fix: the two normalization formulas in INDEX_CALIBRATION now use
   `\mathrm{clip}` instead of `\operatorname{clip}`, which GitHub does not render.

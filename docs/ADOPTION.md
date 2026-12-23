@@ -1,70 +1,115 @@
-# Differentiation, adoption and investment case
+> [🏠 Home](../README.md)
+>
+> **Understand:** [Manifesto](MANIFESTO.md) · [Case studies](CASE_STUDIES.md) · [Framework](FRAMEWORK.md) · [Glossary](GLOSSARY.md)
+>
+> **Assess:** [Risk analysis](RISK_ANALYSIS.md) · [Resilience tests](RESILIENCE_TESTING.md) · [Economic model](ECONOMIC_MODEL.md) · [Metrics](METRICS.md)
+>
+> **Apply:** [90-day playbook](IMPLEMENTATION_PLAYBOOK.md) · [Sharing work](ALLOCATION_OPTIMIZATION.md) · [ARDI index](INDEX_CALIBRATION.md) · [Tools and data](DIAGNOSTIC_TOOLING.md) · **Adoption**
+>
+> **Look up:** [Standards](STANDARDS_CROSSWALK.md) · [References](REFERENCES.md)
 
-> Part of *The AI Resilience Debt Manifesto* · v0.2.1 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
+# Adoption and investment
 
-## 25A. Differentiation from other strategies
+**In short:** this page helps you explain the idea to other people. It covers how it compares with other approaches, what each person gains, how to answer common objections, and how to present the investment to a board.
 
-No strategy is superior in all contexts. Compare actual configurations of capabilities, controls and dependencies rather than labels. The following matrix describes idealized models and plausible risks, not an empirical evaluation.
+<details>
+<summary><b>On this page</b></summary>
 
-| **Dimension** | **Traditional / assisted** | **All-in AI without specific controls** | **ARD integrated** |
+- [The message in 30 seconds](#the-message-in-30-seconds)
+- [Three ways of adopting AI](#three-ways-of-adopting-ai)
+- [What each person gains](#what-each-person-gains)
+- [Why not wait?](#why-not-wait)
+- [Answering common objections](#answering-common-objections)
+- [The investment case](#the-investment-case)
+
+</details>
+
+## The message in 30 seconds
+
+> We want to use more AI, not less. But we also want to be sure that in three years we will still understand what we do, be able to correct it and be able to continue if something fails. This lets us check that from the start, at a cost in proportion to the risk.
+
+## Three ways of adopting AI
+
+No approach is best for everyone. This table compares simplified versions of three. It is reasoning, not the result of a study.
+
+| | Traditional, or with some AI help | Everything with AI, no specific controls | AI with resilience |
 |---|---|---|---|
-| Immediate productivity | Lower or variable; depends on AI use. | Potentially high. | High, with proportionate control investment. |
-| Understanding and succession | Not guaranteed; knowledge may also be concentrated. | Exposure to erosion if work is delegated without practice. | Proven coverage, succession and transfer. |
-| Validation and authority | Depends on existing governance. | Risk of nominal review and overload. | Effective review capacity and authority. |
-| Dependency and recovery | Less AI-specific exposure. | Risk of service or capability loss. | Alternatives and tests based on BIA. |
-| Economic risk | Traditional costs and risks. | Initial savings; potentially greater tail risk and restoration cost. | Value adjusted for cost and residual risk. |
-| Own risks | Inefficiency, difficulty scaling. | Decapitalization, dependence, expectations. | Cost, bureaucracy, poor calibration or inefficient quotas. |
+| **Productivity now** | Lower, or variable. | Potentially high. | High, after paying for some controls. |
+| **Knowledge and renewal** | Not guaranteed. It may also depend on a few people. | May be lost if people stop practising. | Checked, shared and passed on. |
+| **Review and authority** | Depends on how you already work. | May become superficial through overload. | Time and authority to do it properly. |
+| **If AI fails** | Less exposed. | You may lose the service or the ability to provide it. | There are tested alternatives. |
+| **Money** | The usual costs and risks. | Savings at first, possibly large losses later. | Value after including cost and risk. |
+| **Its own dangers** | Inefficiency, difficulty growing. | Loss of knowledge, dependence, excessive expectations. | Cost, bureaucracy, badly chosen quotas. |
 
-### What it adds to DevSecOps, SRE, ITIL and technical debt management
+Look at the last row. **This framework has dangers too.** Applied without judgment, it becomes paperwork.
 
-It retains their controls and objectives: security, quality, availability, maintainability and delivery. It explicitly adds the capacity to understand, regenerate and exercise the judgment of those governing the work; the counterfactual under reduced AI availability; and evaluation of losses and value over time.
+### "We already have DevSecOps, SRE or ITIL"
 
-It may recommend automating almost everything in a low-criticality prototype, whereas an essential service requires greater redundancy, practice and contingency capacity. The differentiator is the risk-based decision, not a larger number of controls.
+Good. Keep them. Those approaches look after security, availability, quality and delivery. This one adds three questions they do not usually ask directly:
 
-## 25B. Positioning and organizational adoption
+- Are we keeping and renewing the **human ability** to direct the work?
+- What would happen if we had **less AI** available?
+- How do the **losses and the value** evolve over time?
 
-The starting point is pro-innovation. The aim is not to slow pilots or set AI against people. It is to incorporate, from the first pilot, a way to measure whether the value generated can be sustained and expanded under changing scenarios.
+If someone is already leading an AI transformation, this does not compete with them. They bring in the tools. This helps check that the benefits last.
 
-| **Stakeholder** | **What they obtain** |
+## What each person gains
+
+| Role | What they get |
 |---|---|
-| CIO / CTO | Productivity and quality now; architectural control, autonomy and evolution capacity later. |
-| CFO / board | Dual-horizon business case, restoration costs, residual and tail risk; verifiable investment decisions. |
-| Risk / CISO | Evidence of controls, alternatives, authority and recovery; integration with existing frameworks. |
-| HR | Critical-skills planning, regeneration, readaptation and retention, without arbitrary headcount targets. |
-| IT consultancy | Differentiation through expertise and evaluation; complements AI development transformation and enables assessment, implementation and monitoring services. |
+| **CIO or CTO** | Productivity today, and control of the architecture and room to evolve tomorrow. |
+| **CFO or board** | A business case that looks at both the short and the long term, including serious risks. |
+| **Risk or security** | Evidence that controls, alternatives and recovery really work. |
+| **HR** | A plan for critical skills, renewal and retention, without arbitrary staff targets. |
+| **IT services companies** | A way to show the depth of their experience, by helping clients evaluate and follow up. |
 
-### Why incorporate it now
+## Why not wait?
 
-Changing a model may be relatively reversible; recovering tacit knowledge or developing a cohort of seniors takes time. If an organization waits several years, training mechanisms may have disappeared. Preserving capabilities has real-option value: it retains future alternatives without requiring predictions about which technology will dominate. The marginal cost of integrating it from the outset is a hypothesis to measure, not a universally established advantage.
+Changing an AI model may take days or weeks. Training a new generation of experts takes years. If you wait until the problem is visible, the people who could have taught them may already have left.
 
-### How to avoid encroaching on existing initiatives
+Keeping your capabilities also keeps your options open. Nobody knows which technology will win, and you do not have to guess if you are able to change.
 
-A development lifecycle transformation initiative implements AI, agents and tools; ARD evaluates the sustainability of its value, risks and capabilities that must remain. It can provide a complementary measurement and governance layer and enrich existing offerings. The public manifesto contains no prices or company brands and does not seek to replace other initiatives.
+Is it cheaper to do this from the start than to fix it later? It seems reasonable to think so, but it has not been shown. It is worth measuring.
 
-## 25C. Objections and responses
+## Answering common objections
 
-| **Objection** | **Testable response** |
-|---|---|
-| “We do not want to slow AI adoption” | Identify where to increase automation for greater value and where controls are needed. |
-| “We need savings this quarter” | Measure the first pilot and agree performance and cost targets, not only future resilience. |
-| “AI will improve dramatically” | Retain capabilities to adopt new generations, evaluate results and migrate. |
-| “We do not need so many developers” | Size capabilities and alternatives by risk, not a fixed headcount. |
-| “We already have an AI-enabled process” | Complement governance, measurement, continuity and economic analysis; reuse tools. |
-| “This is more bureaucracy” | Select controls by impact; measure control cost and remove those that do not add value. |
+**"We don't want to slow down AI."**
+Neither do we. This also shows where you could automate *more*, because the risk is low or under control.
 
-## 25D. Multiyear investment case and decision criteria
+**"We need savings this quarter."**
+Then include them in the goals. Agree on productivity and cost targets for the pilot, and measure them from the first month.
 
-Example retained from the initial executive proposal. Assumptions: €120,000 initial pilot, €300,000 total incremental annual cost (including resources and opportunity), recurring savings of €180,000/year, €3m conditional loss avoided from at most one annual event, three-year horizon and 8% discount rate. All figures are invented; savings are assumed independent of the event.
+**"AI is going to get much better."**
+Probably. To take advantage of it, you will need people who can evaluate the new versions, compare them and migrate to them.
 
-Net annual benefit $`= 180{,}000 + p \times 3{,}000{,}000 - 300{,}000`$.
+**"We don't need so many developers."**
+Perhaps not. The framework does not say how many people you need. It asks which capabilities and alternatives the risk requires.
+
+**"We already have a process with AI."**
+Keep it, and reuse your tools. What this adds is measurement, continuity and an economic view.
+
+**"This is more bureaucracy."**
+It could be, if you do everything. Choose only the controls that have an effect, measure what they cost and remove those that do not help.
+
+## The investment case
+
+This is an example of how you could present it. **All the figures are invented.**
+
+- The pilot costs **€120,000**, once.
+- After that, the additional annual cost is **€300,000**.
+- It saves **€180,000** every year, whatever happens.
+- It avoids a loss of **€3 million** if a serious incident occurs. We assume there is at most one a year.
+- We look at **three years**, with a discount rate of **8%**.
+
+### An average year
 
 ```math
-\mathrm{NPV} = -120{,}000 + \sum_{t=1}^{3} \frac{\text{annual benefit}}{1.08^{t}}
+\text{net benefit per year} = 180{,}000 + p \times 3{,}000{,}000 - 300{,}000
 ```
 
- Annual break-even: p = 4%. Three-year break-even including pilot: approximately 5.55%.
+Here $`p`$ is the probability of the incident in any one year. The result depends almost entirely on it:
 
-| **Annual probability** | **Annual net** | **Annual ROI*** | **3-year NPV** |
+| Probability per year | Net benefit per year | Annual return* | Total value over three years |
 |---|---|---|---|
 | 2% | −€60,000 | −20% | −€274,626 |
 | 4% | €0 | 0% | −€120,000 |
@@ -72,10 +117,44 @@ Net annual benefit $`= 180{,}000 + p \times 3{,}000{,}000 - 300{,}000`$.
 | 6% | €60,000 | 20% | €34,626 |
 | 10% | €180,000 | 60% | €343,877 |
 
-* Annual net / incremental recurring cost; NPV includes initial investment. Do not confuse with multiyear ROI or estimate p from this example.
+*\* Net benefit divided by the €300,000 annual cost. It does not include the pilot.*
 
-### Governance decision
+### How to read it
 
-Agree criteria and evidence before the pilot. Initial examples, not guarantees: inventory of all critical components, verified coverage and substitutes, policy applied, two controlled exercises, RTO and minimum capacity, productivity and quality comparison, action plan. Previous pilot targets such as coverage 60→100%, recovery 8→4 h or autonomy 40→75% were illustrative; calibrate by client.
+- With a probability of **4%**, each year pays for itself, but you do not recover the pilot.
+- You need about **5.55%** to recover everything in three years.
+- With 10%, the investment is clearly worthwhile.
 
-Investment in controls may not be justified if risks are low, costs high or more efficient alternatives exist. In critical processes, a negative average return does not exempt the organization from legal requirements or unacceptable-risk limits. The recommendation rests on value, tolerance and evidence, not selling a predetermined outcome.
+The total value is the *net present value* (NPV). It includes the pilot and gives less weight to the later years:
+
+```math
+\mathrm{NPV} = -120{,}000 + \sum_{t=1}^{3} \frac{\text{net benefit per year}}{1.08^{t}}
+```
+
+**The right question for the board** is not "is the probability exactly 5.55%?", because nobody knows. It is "do we believe it is clearly above or clearly below that?".
+
+### Before approving it
+
+Agree on what you want to see at the end of the pilot. For example:
+
+- A complete list of the critical components.
+- Verified knowledge and substitutes for them.
+- A policy for sharing work, already in use.
+- Two exercises carried out.
+- Known recovery times and minimum capacity.
+- A comparison of productivity and quality.
+- A plan for what remains.
+
+You may see targets such as "coverage from 60% to 100%", "recovery from 8 to 4 hours" or "autonomy from 40% to 75%". They are examples. Set your own.
+
+### When not to invest
+
+It may not be worth it if the risk is low, the controls are expensive or there is a simpler solution. Saying so makes the rest of your proposal more credible.
+
+There is one exception. In critical processes, a poor average return does not free you from legal obligations, or from risks that you simply cannot accept.
+
+---
+
+← Previous: [Tools and data](DIAGNOSTIC_TOOLING.md) &nbsp;|&nbsp; [Back to top](#adoption-and-investment) &nbsp;|&nbsp; Next: [Standards](STANDARDS_CROSSWALK.md) →
+
+<sub>*The AI Resilience Debt Manifesto* · © 2026 Antonio García · All rights reserved · [License](../LICENSE)</sub>

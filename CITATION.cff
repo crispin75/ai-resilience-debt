@@ -14,9 +14,9 @@ type: report
 authors:
   - family-names: "García"
     given-names: "Antonio"
-version: "0.2.1"
+version: "0.3.0"
 doi: "10.5281/zenodo.25483352"
-date-released: "2026-12-22"
+date-released: "2026-12-23"
 keywords:
   - artificial intelligence
   - AI governance

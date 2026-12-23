@@ -2,47 +2,90 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25483352.svg)](https://doi.org/10.5281/zenodo.25483352)
 
-*Maximize the value of AI without compromising the human and organizational capabilities needed to understand, govern, sustain and evolve that value.*
+**How to get the most out of AI without losing the ability to understand, correct and continue your own work.**
 
-**Version 0.2.1 · 22 December 2026 · Antonio García**
+*Antonio García · Version 0.3.0 · December 2026*
 
-**AI Resilience Debt (ARD)** is the accumulated gap between the organizational capabilities and viable operating alternatives required to sustain AI-enabled activities within risk tolerance, and the capabilities and alternatives actually retained as a consequence of AI adoption.
+---
 
-Dependence is not inherently debt. The concern is **unmanaged exposure** or **progressive deterioration** beyond agreed risk limits, especially where the human factor and the **reversibility** of AI-enabled decisions and operations are not designed in from the start.
+## What is this about?
 
-## Contents
+AI helps us work faster, and often better. But while everything is going well, an organization may be losing something without realizing it:
 
-| Document | Contents |
-|---|---|
-| [MANIFESTO](docs/MANIFESTO.md) | Definition, scope, boundaries and the manifesto principles |
-| [CASE_STUDIES](docs/CASE_STUDIES.md) | Knight Capital, TSB Bank, USS Yorktown and a cross-industry bid office case |
-| [FRAMEWORK](docs/FRAMEWORK.md) | Nine dimensions, accumulation/regeneration dynamics, task allocation, succession and effective authority, competitiveness |
-| [RISK_ANALYSIS](docs/RISK_ANALYSIS.md) | Assessment techniques, risk register, bow-tie barriers, dependency and continuity scenarios |
-| [RESILIENCE_TESTING](docs/RESILIENCE_TESTING.md) | Human Resilience Tests and test protocol |
-| [ECONOMIC_MODEL](docs/ECONOMIC_MODEL.md) | Principal, interest and ROI; four financial scenarios; tail risk and liquidity |
-| [METRICS](docs/METRICS.md) | Common protocol and 69 + 1 experimental metric specifications (B1–B9, EXP) |
-| [STANDARDS_CROSSWALK](docs/STANDARDS_CROSSWALK.md) | Thematic traceability to NIST AI RMF, ISO/IEC, EU AI Act, DORA, NIS2 and management frameworks |
-| [INDEX_CALIBRATION](docs/INDEX_CALIBRATION.md) | ARDI index design, normalization, weighting, calibration and double-counting control |
-| [ALLOCATION_OPTIMIZATION](docs/ALLOCATION_OPTIMIZATION.md) | Decision variables, objective, constraints and initial allocation algorithm |
-| [DIAGNOSTIC_TOOLING](docs/DIAGNOSTIC_TOOLING.md) | Tooling modules and minimum data schema |
-| [IMPLEMENTATION_PLAYBOOK](docs/IMPLEMENTATION_PLAYBOOK.md) | 90-day implementation, scale-up criteria, responsibilities, dashboards and empirical validation |
-| [ADOPTION](docs/ADOPTION.md) | Differentiation from DevSecOps/SRE/ITIL, organizational adoption, objections and multiyear investment case |
-| [REFERENCES](docs/REFERENCES.md) | Numbered references |
+- the people who understood how things work;
+- the opportunities for beginners to learn;
+- the time and authority to question a result;
+- a way to carry on if the AI fails.
 
-## Notation
+We call that hidden gap **AI Resilience Debt**: *the difference between what you would need to stay in control and what you really have.*
 
-Formulas are written in LaTeX and render on GitHub. Symbols are defined where they are used; see the *Notation* section of [METRICS](docs/METRICS.md).
+**This is not a manifesto against AI.** We want you to use it more, and to be able to keep benefiting from it in five years' time.
 
-## Status
+## Is it for you?
 
-Conceptual and operational proposal under development. It is **not** a standard, certification, empirically validated framework or legal compliance opinion. Formulas, thresholds and examples are design proposals; all monetary figures are illustrative. References to standards indicate thematic traceability, not equivalence or endorsement. Prepared with AI assistance.
+Ask yourself these five questions about an important process that uses AI:
 
-## How to cite
+1. If the AI stopped tomorrow, could we cover the essentials?
+2. Is there more than one person who really understands how it works?
+3. If the AI made a subtle mistake, would someone notice?
+4. Could that person stop it, and would they feel able to?
+5. Are our junior people learning to do this, or only to ask for it?
+
+If you answered "no" or "I'm not sure" to any of them, you will find something useful here.
+
+## Where do I start?
+
+| If you… | Read this | Time |
+|---|---|---|
+| want to understand the idea | [The manifesto](docs/MANIFESTO.md) | 7 min |
+| prefer examples | [Case studies](docs/CASE_STUDIES.md) | 5 min |
+| want to apply it in your organization | [The 90-day playbook](docs/IMPLEMENTATION_PLAYBOOK.md) | 7 min |
+| have to convince someone | [Adoption and investment](docs/ADOPTION.md) | 7 min |
+| come across a term you don't know | [The glossary](docs/GLOSSARY.md) | as needed |
+
+## All the pages
+
+**Understand it**
+
+- [The manifesto](docs/MANIFESTO.md): what the debt is, and ten principles for avoiding it.
+- [Case studies](docs/CASE_STUDIES.md): three real events and an everyday example.
+- [The framework](docs/FRAMEWORK.md): how the debt builds up and what to change in daily work.
+- [Glossary](docs/GLOSSARY.md): every term in plain words.
+
+**Assess your situation**
+
+- [Risk analysis](docs/RISK_ANALYSIS.md): what could go wrong and how to be ready.
+- [Human Resilience Tests](docs/RESILIENCE_TESTING.md): ten exercises to check it in practice.
+- [Economic model](docs/ECONOMIC_MODEL.md): what it costs to prepare, and what it costs not to.
+- [Metrics](docs/METRICS.md): 69 proposals plus one experiment, with a guide to choosing a few.
+
+**Put it into practice**
+
+- [Implementation playbook](docs/IMPLEMENTATION_PLAYBOOK.md): a 90-day plan.
+- [Allocation optimization](docs/ALLOCATION_OPTIMIZATION.md): how to share work between people and AI.
+- [The ARDI index](docs/INDEX_CALIBRATION.md): how to summarize the gaps in one figure, and when not to.
+- [Tools and data](docs/DIAGNOSTIC_TOOLING.md): from a spreadsheet to a complete tool.
+- [Adoption and investment](docs/ADOPTION.md): how to explain it, answer objections and present the numbers.
+
+**Look things up**
+
+- [Standards and laws](docs/STANDARDS_CROSSWALK.md): how it relates to NIST, ISO, the EU AI Act and others.
+- [References](docs/REFERENCES.md): the sources.
+
+Every page has a menu at the top and links to the previous and next page at the bottom.
+
+## What you should know before using it
+
+This is a **proposal under development**. It is not a standard, a certification or legal advice, and it has not yet been validated with scientific studies. The formulas are proposals, and the amounts of money in the examples are invented unless a source is given. Mentioning a standard does not mean that its authors endorse this work. It was prepared with the help of AI.
+
+If you try it, we would love to know what worked and what did not. [Here is how to tell us](CONTRIBUTING.md).
+
+## How to cite it
 
 García, A. (2026). *The AI Resilience Debt Manifesto*. Zenodo. https://doi.org/10.5281/zenodo.25483352
 
-This concept DOI always resolves to the latest version. Each release also has its own DOI, listed on the Zenodo page (v0.1.0: https://doi.org/10.5281/zenodo.25483354). See also [CITATION.cff](CITATION.cff).
+This link always leads to the latest version. Each version also has its own DOI, which you can find on the Zenodo page. See also [CITATION.cff](CITATION.cff).
 
 ## License
 
-© 2026 Antonio García. **All rights reserved.** See [LICENSE](LICENSE). Public availability on GitHub does not grant any license beyond the rights GitHub's Terms of Service give users to view and fork.
+© 2026 Antonio García. **All rights reserved.** You may read it, discuss it and cite it. For any other use, see the [LICENSE](LICENSE).

@@ -1,43 +1,89 @@
-# Standards crosswalk
+> [🏠 Home](../README.md)
+>
+> **Understand:** [Manifesto](MANIFESTO.md) · [Case studies](CASE_STUDIES.md) · [Framework](FRAMEWORK.md) · [Glossary](GLOSSARY.md)
+>
+> **Assess:** [Risk analysis](RISK_ANALYSIS.md) · [Resilience tests](RESILIENCE_TESTING.md) · [Economic model](ECONOMIC_MODEL.md) · [Metrics](METRICS.md)
+>
+> **Apply:** [90-day playbook](IMPLEMENTATION_PLAYBOOK.md) · [Sharing work](ALLOCATION_OPTIMIZATION.md) · [ARDI index](INDEX_CALIBRATION.md) · [Tools and data](DIAGNOSTIC_TOOLING.md) · [Adoption](ADOPTION.md)
+>
+> **Look up:** **Standards** · [References](REFERENCES.md)
 
-> Part of *The AI Resilience Debt Manifesto* · v0.2.1 · © 2026 Antonio García · All rights reserved. See [LICENSE](../LICENSE).
+# How it relates to standards and laws
 
-## 26. Standards traceability: AI frameworks
+**In short:** if your organization already follows a standard or must comply with a law, this page shows where the framework may help you. It points out related topics. **It does not certify anything or guarantee compliance, and no standards body has endorsed it.**
 
-The matrix is thematic and preliminary. The B1–B9 specifications already include metric-level mappings; this section identifies framework purpose, evidence provided and limitations. No conformity, certification or institutional endorsement is claimed.
+<details>
+<summary><b>On this page</b></summary>
 
-| **Framework** | **ARD connection** | **Contribution / limitation** |
+- [How to use this page](#how-to-use-this-page)
+- [About artificial intelligence](#about-artificial-intelligence)
+- [About risk, continuity and management](#about-risk-continuity-and-management)
+- [Before you rely on this for compliance](#before-you-rely-on-this-for-compliance)
+
+</details>
+
+## How to use this page
+
+1. Find the standards or laws that already affect you.
+2. See which [metric blocks](METRICS.md) are related.
+3. Use your results as *possible evidence*, and check the exact requirement in the official text.
+
+You do not need to know all of them. Most organizations will be interested in three or four rows.
+
+## About artificial intelligence
+
+| Reference | What it is | Where this framework may help |
 |---|---|---|
-| NIST AI RMF 1.0 [1] | GOVERN, MAP, MEASURE, MANAGE. | Skills, context, measurement and residual risk; ARD adds erosion, regeneration and scenarios. |
-| NIST SI RMF 2.0 IPD [2] | GOVERN 1.5, 2.2, 3.1, 3.2, 4; MAP, MEASURE, MANAGE; App. C. | Measurement of effective oversight, dependence and sustained value; draft, not final standard. |
-| NIST AI 600-1 [23] | Generative AI risk profile. | Interaction risks, controls and dependencies; organizational complement. |
-| ISO/IEC 42001:2023 [22] | AI management system. | Evidence of roles, risk, monitoring and improvement; not certification. |
-| ISO/IEC 23894:2023 [22] | AI risk management. | Residual risk analysis, scenarios and dynamic allocation. |
-| ISO/IEC 42005 [35] | Impact assessment. | Effects on people, customers, capabilities and continuity. |
-| ISO/IEC 38507 [35] | AI governance. | Management decisions, value and responsibilities. |
-| AI Act [10] | Art. 4 (literacy); 9 (risk), 14 (oversight), 26 (deployer obligations), as applicable. | Measure competence and authority; do not extend high-risk requirements to all uses. |
-| CEN-CENELEC / UNE [36] | Standards supporting the AI Act. | Possible future mappings by harmonized standard and scope. |
+| **NIST AI RMF 1.0** [[1](REFERENCES.md#ref-1)] | A voluntary US guide to managing AI risks. It has four functions: *Govern, Map, Measure* and *Manage*. | Adds how capabilities are lost and renewed, with scenarios for testing it. |
+| **NIST SI RMF 2.0** [[2](REFERENCES.md#ref-2)] | The draft of its successor, open for public comment. | Measuring whether oversight is effective, dependence and sustained value. Related sections: GOVERN 1.5, 2.2, 3.1, 3.2 and 4; MAP; MEASURE; MANAGE; Appendix C. As a draft, it may change. |
+| **NIST AI 600-1** [[23](REFERENCES.md#ref-23)] | A NIST profile specific to generative AI. | Complements it with the organizational side. |
+| **ISO/IEC 42001** [[22](REFERENCES.md#ref-22)] | A standard for managing AI in an organization. | Evidence about roles, risks, follow-up and improvement. |
+| **ISO/IEC 23894** [[22](REFERENCES.md#ref-22)] | Guidance on AI risk management. | Scenarios, remaining risk and how work is shared out. |
+| **ISO/IEC 42005** [[35](REFERENCES.md#ref-35)] | How to assess the impact of an AI system. | Effects on people, customers, capabilities and continuity. |
+| **ISO/IEC 38507** [[35](REFERENCES.md#ref-35)] | How governing bodies should deal with AI. | Decisions, value and responsibilities. |
+| **EU AI Act** [[10](REFERENCES.md#ref-10)] | European Union law on AI. Related articles: 4 (AI literacy), 9 (risk management), 14 (human oversight) and 26 (obligations of those who use the systems). | Measuring people's competence and real authority. Not every obligation applies to every use, and some apply only to high-risk systems. |
+| **CEN-CENELEC and UNE** [[36](REFERENCES.md#ref-36)] | European and Spanish bodies working on standards related to the AI Act. | Possible links in the future. |
 
-Legislation and standards evolve: review edition, consolidated text, application dates, actor, sector and presumption of conformity where appropriate. The full licensed text of all ISO standards is not available here; clause numbers are not invented.
+## About risk, continuity and management
 
-## 27. Standards traceability: risk, continuity and value
+| Reference | What it is about | Related blocks | What it may contribute |
+|---|---|---|---|
+| **ISO 31000, IEC 31010** [[9](REFERENCES.md#ref-9)] | Risk management | B5, B8, B9 | Risk analysis, protections, remaining risk and cost. |
+| **ISO 22301, NIST SP 800-34** [[11](REFERENCES.md#ref-11)] | Business continuity | B2, B4, B5, B6 | Alternative capacity, recovery times and exercises without AI. |
+| **ISO 30401** [[12](REFERENCES.md#ref-12)] | Knowledge management | B1, B2 | Demonstrated, shared and up-to-date knowledge. |
+| **ISO 30414** [[12](REFERENCES.md#ref-12)] | Information on human capital | B2, B3 | Renewal of senior staff, practice and adaptation. |
+| **ISO/IEC 27001** [[35](REFERENCES.md#ref-35)] | Information security | B5, B9 | Dependencies, permissions and continuity. |
+| **ISO/IEC 25010, ISO 9001** [[35](REFERENCES.md#ref-35)] | Software quality and quality management | B4, B6 | Comparable quality, delivery and expectations. |
+| **EU DORA, NIS2** [[33](REFERENCES.md#ref-33)] | Digital resilience in finance, and cybersecurity, in the EU | B5, B6, B9 | Suppliers, tests and recovery, for the organizations covered. |
+| **COBIT, ITIL** [[37](REFERENCES.md#ref-37)] | IT governance and service management | B4 to B9 | Value, continuity, incidents and service agreements. |
+| **COSO ERM, Open FAIR** [[16](REFERENCES.md#ref-16),[38](REFERENCES.md#ref-38)] | Enterprise risk, and risk in economic terms | B7, B8, B9 | Exposure expressed in money, for decision-making. |
+| **DORA Metrics, SPACE** [[7](REFERENCES.md#ref-7),[8](REFERENCES.md#ref-8)] | Productivity in software development | B3, B4, B7 | What productivity would be without AI. |
+| **Three Lines Model** [[34](REFERENCES.md#ref-34)] | Separation of roles in risk control | B9 | Management, supervision and independent audit. |
 
-| **Framework** | **Blocks** | **Differential evidence** |
-|---|---|---|
-| ISO 31000 / IEC 31010 [9] | B5, B8, B9 | BIA, FMEA, STPA, fault tree, barriers, residual risk and cost. |
-| ISO 22301 / SP 800-34 [11] | B2, B4, B5, B6 | Alternative capacity, recovery times and AI-loss exercises. |
-| ISO 30401 [12] | B1, B2 | Demonstrated knowledge, redundancy, transfer and freshness. |
-| ISO 30414:2025 [12] | B2, B3 | Senior renewal, practical exposure, readaptation. |
-| ISO/IEC 27001 [35] | B5, B9 | Dependencies, permissions, security and continuity. |
-| ISO/IEC 25010 / ISO 9001 [35] | B4, B6 | Comparable quality, delivery and expectations. |
-| EU DORA / NIS2 [33] | B5, B6, B9 | Resilience, third parties, tests and recovery for entities in scope. |
-| COBIT / ITIL [37] | B4–B9 | Service governance, value, continuity, incidents and SLA. |
-| COSO ERM / Open FAIR [16,38] | B7, B8, B9 | Quantified enterprise risk, exposure and decisions. |
-| DORA Metrics / SPACE [7,8] | B3, B4, B7 | Productivity and quality, extended to the without-AI counterfactual. |
-| IIA Three Lines [34] | B9 | Roles, management and independent assurance. |
+> **Two different things are called DORA.** *EU DORA* is a European law on digital resilience in the financial sector. *DORA Metrics* come from a research programme on software delivery. They are unrelated.
 
-Engineering DORA (delivery performance research) is not the EU DORA Regulation. IIA is the Institute of Internal Auditors. If “IAT” referred to another framework, its identity requires confirmation; no requirements are attributed to it.
+## Before you rely on this for compliance
 
-### Future formal traceability
+- **Check the current version.** Laws and standards change, and so do the dates on which they apply.
+- **Check whether it affects you.** It depends on your role, your sector and how you use AI.
+- **Read the official text.** Many ISO standards have to be purchased. We have not reviewed the full text of all of them, so we do not cite specific clauses.
+- **Ask a specialist** if the consequences matter.
 
-Create a register: metric ID, reference/version, article/clause, exact requirement, mapping type (direct, partial, extension, unrelated), actor and scope, required evidence, coverage and verification owner. Obtain licensed texts where appropriate and compliance review. The 70 specifications provide a basis for that register, not a certified audit matrix.
+### If you need formal traceability
+
+Prepare a table with one row for each link between a metric and a requirement:
+
+- the metric, and the exact version, article or clause;
+- what the requirement literally says;
+- the type of link: *direct*, *partial*, *extension* or *none*;
+- who it applies to, and in what situation;
+- what evidence is needed, and what you already have;
+- who has checked it.
+
+The metric pages indicate related standards and are a good starting point. They are not an audit matrix.
+
+---
+
+← Previous: [Adoption](ADOPTION.md) &nbsp;|&nbsp; [Back to top](#how-it-relates-to-standards-and-laws) &nbsp;|&nbsp; Next: [References](REFERENCES.md) →
+
+<sub>*The AI Resilience Debt Manifesto* · © 2026 Antonio García · All rights reserved · [License](../LICENSE)</sub>
