@@ -56,4 +56,5 @@ shutil.rmtree(SRC, ignore_errors=True)
 for f in [ROOT / "README.md", *sorted((ROOT / "docs").rglob("*.md"))]:
     convert(f.relative_to(ROOT).as_posix())
 shutil.copytree(HERE / "assets", SRC / "assets")
+shutil.copytree(HERE / "root", SRC, dirs_exist_ok=True)  # e.g. Google verification file
 sys.exit(subprocess.call([sys.executable, "-m", "mkdocs", "build", "--strict", "--clean", "-f", "mkdocs.yml"], cwd=HERE))
