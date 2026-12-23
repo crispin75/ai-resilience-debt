@@ -1,0 +1,85 @@
+site_name: The AI Resilience Debt Manifesto
+site_url: https://crispin75.github.io/ai-resilience-debt/
+site_author: Antonio García
+repo_url: https://github.com/crispin75/ai-resilience-debt
+repo_name: GitHub
+edit_uri: ""
+copyright: © 2026 Antonio García. All rights reserved.
+docs_dir: _src
+site_dir: _site
+validation:
+  anchors: warn
+  links:
+    not_found: warn
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  font: false
+  icon:
+    logo: material/shield-check
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: teal
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: teal
+      toggle: {icon: material/weather-sunny, name: Light mode}
+  features: [navigation.sections, navigation.footer, navigation.top, search.suggest, search.highlight]
+plugins:
+  - search
+  - privacy
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+  - pymdownx.arithmatex: {generic: true}
+  - pymdownx.superfences:
+      custom_fences:
+        - {name: mermaid, class: mermaid, format: !!python/name:pymdownx.superfences.fence_code_format }
+extra_css:
+  - assets/katex/katex.min.css
+  - assets/site.css
+extra_javascript:
+  - assets/katex/katex.min.js
+  - assets/site.js
+nav:
+  - Home: index.md
+  - Understand:
+      - The manifesto: manifesto.md
+      - Case studies: case-studies.md
+      - The framework: framework.md
+      - Glossary: glossary.md
+  - Assess:
+      - Risk analysis: risk-analysis.md
+      - Human Resilience Tests: resilience-testing.md
+      - Economic model: economic-model.md
+      - Metrics:
+          - How to use the metrics: metrics.md
+          - B1 · Knowledge: metrics/b1.md
+          - 'B2 · Skills and renewal': metrics/b2.md
+          - 'B3 · Motivation and people': metrics/b3.md
+          - 'B4 · Productivity and quality': metrics/b4.md
+          - 'B5 · Operational resilience': metrics/b5.md
+          - 'B6 · Customers': metrics/b6.md
+          - 'B7 · Competitiveness': metrics/b7.md
+          - 'B8 · Economic risk': metrics/b8.md
+          - 'B9 · Governance': metrics/b9.md
+          - 'EXP · Experimental metric': metrics/exp.md
+  - Apply:
+      - 90-day playbook: implementation-playbook.md
+      - Sharing work with AI: allocation-optimization.md
+      - The ARDI index: index-calibration.md
+      - Tools and data: diagnostic-tooling.md
+      - Adoption and investment: adoption.md
+  - Look up:
+      - Standards and laws: standards-crosswalk.md
+      - References: references.md
