@@ -1,0 +1,1879 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Is someone really in control, and is the debt growing or shrinking? The first five metrics follow the debt itself. The next four concern how work and risk are shared out. The last three check whether…">
+      
+      
+        <meta name="author" content="Antonio García">
+      
+      
+        <link rel="canonical" href="https://crispin75.github.io/ai-resilience-debt/metrics/b9/">
+      
+      
+        <link rel="prev" href="../b8/">
+      
+      
+        <link rel="next" href="../exp/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+  <title>B9 · Governance | AI Resilience Debt</title>
+
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/katex/katex.min.css">
+    
+      <link rel="stylesheet" href="../../assets/site.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="The AI Resilience Debt Manifesto">
+  <meta property="og:title" content="B9 · Governance">
+  <meta property="og:description" content="Is someone really in control, and is the debt growing or shrinking? The first five metrics follow the debt itself. The next four concern how work and risk are shared out. The last three check whether…">
+  <meta property="og:url" content="https://crispin75.github.io/ai-resilience-debt/metrics/b9/">
+  
+  
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#b9--governance" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="The AI Resilience Debt Manifesto" class="md-header__button md-logo" aria-label="The AI Resilience Debt Manifesto" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m10 17-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9m-6-8L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            The AI Resilience Debt Manifesto
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              B9 · Governance
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="teal"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="teal"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/crispin75/ai-resilience-debt" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="The AI Resilience Debt Manifesto" class="md-nav__button md-logo" aria-label="The AI Resilience Debt Manifesto" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m10 17-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9m-6-8L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></svg>
+
+    </a>
+    The AI Resilience Debt Manifesto
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/crispin75/ai-resilience-debt" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Understand
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Understand
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manifesto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The manifesto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../case-studies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Case studies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../framework/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The framework
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assess
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Assess
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../risk-analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Risk analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resilience-testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human Resilience Tests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../economic-model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Economic model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metrics
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Metrics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to use the metrics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B1 · Knowledge
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B2 · Skills and renewal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B3 · Motivation and people
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B4 · Productivity and quality
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B5 · Operational resilience
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B6 · Customers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B7 · Competitiveness
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../b8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B8 · Economic risk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B9 · Governance
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B9 · Governance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#b9-01--ai-resilience-debt-index-ardi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-01 · AI Resilience Debt Index (ARDI)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-02--ai-resilience-debt-principal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-02 · AI Resilience Debt Principal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-03--ai-resilience-debt-interest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-03 · AI Resilience Debt Interest
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-04--ai-resilience-debt-accumulation-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-04 · AI Resilience Debt Accumulation Rate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-05--ai-resilience-debt-repayment-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-05 · AI Resilience Debt Repayment Rate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-06--human-task-allocation-ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-06 · Human Task Allocation Ratio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-07--stratified-task-coverage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-07 · Stratified Task Coverage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-08--residual-risk-exposure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-08 · Residual Risk Exposure
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-09--optimal-automation-ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-09 · Optimal Automation Ratio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-10--human-challenge-effectiveness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-10 · Human Challenge Effectiveness
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-11--human-override-authority" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-11 · Human Override Authority
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-12--risk-escalation-effectiveness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-12 · Risk Escalation Effectiveness
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EXP · Experimental metric
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apply
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Apply
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../implementation-playbook/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    90-day playbook
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../allocation-optimization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sharing work with AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../index-calibration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The ARDI index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../diagnostic-tooling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tools and data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../adoption/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adoption and investment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../standards-crosswalk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Standards and laws
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../references/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#b9-01--ai-resilience-debt-index-ardi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-01 · AI Resilience Debt Index (ARDI)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-02--ai-resilience-debt-principal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-02 · AI Resilience Debt Principal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-03--ai-resilience-debt-interest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-03 · AI Resilience Debt Interest
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-04--ai-resilience-debt-accumulation-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-04 · AI Resilience Debt Accumulation Rate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-05--ai-resilience-debt-repayment-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-05 · AI Resilience Debt Repayment Rate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-06--human-task-allocation-ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-06 · Human Task Allocation Ratio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-07--stratified-task-coverage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-07 · Stratified Task Coverage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-08--residual-risk-exposure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-08 · Residual Risk Exposure
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-09--optimal-automation-ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-09 · Optimal Automation Ratio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-10--human-challenge-effectiveness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-10 · Human Challenge Effectiveness
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-11--human-override-authority" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-11 · Human Override Authority
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b9-12--risk-escalation-effectiveness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B9-12 · Risk Escalation Effectiveness
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="b9--governance">B9 · Governance<a class="headerlink" href="#b9--governance" title="Permanent link">&para;</a></h1>
+<p><strong>In short:</strong> Is someone really in control, and is the debt growing or shrinking? The first five metrics follow the debt itself. The next four concern how work and risk are shared out. The last three check whether human oversight works in reality.</p>
+<p><em>The examples use invented numbers. <a href="../#how-to-read-each-metric">How to read each metric</a> explains the format.</em></p>
+<p><a id="b9-01"></a></p>
+<h3 id="b9-01--ai-resilience-debt-index-ardi">B9-01 · AI Resilience Debt Index (ARDI)<a class="headerlink" href="#b9-01--ai-resilience-debt-index-ardi" title="Permanent link">&para;</a></h3>
+<p><strong>Overall, how far are we from where we need to be?</strong></p>
+<p>It summarizes several gaps in a figure from 0 (no gap) to 100 (at or beyond the worst limits you have set). How it is built is explained in <a href="../../index-calibration/">the ARDI index</a>.</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(\mathrm{ARDI} = 100 \times \dfrac{\sum_i w_i d_i}{\sum_i w_i}\)</span> over eligible normalized gaps <span class="arithmatex">\(d_i\)</span>, only after calibration; vector and vetoes reported separately.</li>
+<li><strong>How to measure it:</strong> Record each metric, its target and its version. Review quarterly.</li>
+<li><strong>How to read it:</strong> Lower is better. Use it only after calibrating it. Always show critical problems separately, and say how much of the data you actually have. The values and weights are not a standard.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-1">1</a>,<a href="../../references/#ref-3">3</a>,<a href="../../references/#ref-10">10</a>]. Related to: NIST MEASURE 1; ISO 42001; original proposal.</li>
+</ul>
+<p><a id="b9-02"></a></p>
+<h3 id="b9-02--ai-resilience-debt-principal">B9-02 · AI Resilience Debt Principal<a class="headerlink" href="#b9-02--ai-resilience-debt-principal" title="Permanent link">&para;</a></h3>
+<p><strong>What would it cost to close our gaps today?</strong></p>
+<p>It is the minimum realistic extra cost of reaching your targets: training, substitutes, alternatives, tests. See <a href="../../economic-model/#the-debt-analogy-principal-and-interest">the debt analogy</a>.</p>
+<ul>
+<li><strong>Calculation:</strong> Minimum feasible incremental cost of closing gaps to targets, in euros at date t.</li>
+<li><strong>How to measure it:</strong> Estimate it from improvement plans and the resources they need. Review quarterly.</li>
+<li><strong>How to read it:</strong> Lower is better, if it falls because the gaps have really closed. If one action closes three gaps, count its cost once.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-3">3</a>,<a href="../../references/#ref-16">16</a>]. Related to: ISO 23894; FAIR (adaptation); technical debt analogy.</li>
+</ul>
+<p><a id="b9-03"></a></p>
+<h3 id="b9-03--ai-resilience-debt-interest">B9-03 · AI Resilience Debt Interest<a class="headerlink" href="#b9-03--ai-resilience-debt-interest" title="Permanent link">&para;</a></h3>
+<p><strong>What do our gaps cost us while they remain open?</strong></p>
+<p>These are the recurring extra costs: work done twice, additional reviews, lost capacity.</p>
+<ul>
+<li><strong>Calculation:</strong> Incremental recurring cost attributable to persistent gaps per period, excluding principal.</li>
+<li><strong>How to measure it:</strong> Look at rework, reviews and operating costs. Review quarterly.</li>
+<li><strong>How to read it:</strong> Lower is better. Keep what you have already paid separate from what you fear you might lose, which belongs in the expected loss (<a href="../b8/#b8-03">B8-03</a>).</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-3">3</a>,<a href="../../references/#ref-16">16</a>]. Related to: ISO 23894; FAIR (adaptation).</li>
+</ul>
+<p><a id="b9-04"></a></p>
+<h3 id="b9-04--ai-resilience-debt-accumulation-rate">B9-04 · AI Resilience Debt Accumulation Rate<a class="headerlink" href="#b9-04--ai-resilience-debt-accumulation-rate" title="Permanent link">&para;</a></h3>
+<p><strong>How fast is the debt growing?</strong></p>
+<p>Add the new gaps and the deterioration of the existing ones during the period. It is the tap filling the bathtub.</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(\sum \text{new gaps} + \sum \text{worsening of existing gaps}\)</span> during period, in comparable units or euros.</li>
+<li><strong>How to measure it:</strong> Keep a dated list of gaps and changes in scope. Review monthly.</li>
+<li><strong>How to read it:</strong> Lower is better. Distinguish three things: a real deterioration, a new system on the list, and a target you have raised. Do not add up different units.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-3">3</a>]. Related to: GOVERN 1.5; ISO 42001; original proposal.</li>
+</ul>
+<p><a id="b9-05"></a></p>
+<h3 id="b9-05--ai-resilience-debt-repayment-rate">B9-05 · AI Resilience Debt Repayment Rate<a class="headerlink" href="#b9-05--ai-resilience-debt-repayment-rate" title="Permanent link">&para;</a></h3>
+<p><strong>How fast are we paying it off?</strong></p>
+<p>Add up the reductions you have <em>verified</em> during the period. It is the drain in the bathtub. If you accumulate more than you repay, the debt is growing.</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(\sum \text{verified reduction in existing gaps}\)</span> during period, in same unit as accumulation.</li>
+<li><strong>How to measure it:</strong> Close a gap only with evidence and a repeated test. Review monthly.</li>
+<li><strong>How to read it:</strong> Higher is better, at a reasonable cost. Marking a task as "done" does not mean the capability has been recovered.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-3">3</a>]. Related to: NIST MANAGE; ISO 42001; original proposal.</li>
+</ul>
+<p><a id="b9-06"></a></p>
+<h3 id="b9-06--human-task-allocation-ratio">B9-06 · Human Task Allocation Ratio<a class="headerlink" href="#b9-06--human-task-allocation-ratio" title="Permanent link">&para;</a></h3>
+<p><strong>How much of the work do people lead?</strong></p>
+<p>Divide the hours of work led by people by the total, separately for each type of task. If they lead 30 of 200 hours, the ratio is 15%.</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(\dfrac{\text{human-led hours or equivalent units}}{\text{total}}\)</span>, by stratum; declare unit.</li>
+<li><strong>How to measure it:</strong> Record who leads each task. Review weekly.</li>
+<li><strong>How to read it:</strong> There is no ideal figure for everyone. Do not count tickets, because they vary in size, and do not impose the same percentage across the organization.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-4">4</a>,<a href="../../references/#ref-10">10</a>]. Related to: GOVERN 3.1; ISO 23894; original proposal.</li>
+</ul>
+<p><a id="b9-07"></a></p>
+<h3 id="b9-07--stratified-task-coverage">B9-07 · Stratified Task Coverage<a class="headerlink" href="#b9-07--stratified-task-coverage" title="Permanent link">&para;</a></h3>
+<p><strong>Are people practising across the full range of work?</strong></p>
+<p>Group the tasks by area, type, size, difficulty and importance. In how many groups do people get enough practice? The previous metric tells you <em>how much</em> they practise. This one tells you whether it is <em>varied</em>.</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(100 \times \dfrac{\sum_s w_s\,\mathbb{1}[\text{sufficient human practice in } s]}{\sum_s w_s}\)</span></li>
+<li><strong>How to measure it:</strong> Classify the tasks and review monthly.</li>
+<li><strong>How to read it:</strong> Higher is better, and the critical groups must be covered. If people get only small tasks, they will not learn to handle big ones.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-4">4</a>,<a href="../../references/#ref-13">13</a>]. Related to: ISO 30401; ISO 30414; original proposal.</li>
+</ul>
+<p><a id="b9-08"></a></p>
+<h3 id="b9-08--residual-risk-exposure">B9-08 · Residual Risk Exposure<a class="headerlink" href="#b9-08--residual-risk-exposure" title="Permanent link">&para;</a></h3>
+<p><strong>What risk remains after everything we have done?</strong></p>
+<p>For each risk, note its likelihood and its consequences once the protections are working, and compare them with what you are willing to accept. Express it in money only if you can do so reliably.</p>
+<ul>
+<li><strong>Calculation:</strong> Vector of probabilities and consequences after controls, plus tolerances; € if quantifiable.</li>
+<li><strong>How to measure it:</strong> Use the risk register and tests of the protections. Review quarterly.</li>
+<li><strong>How to read it:</strong> It should fall to an acceptable level. If you decide to accept a higher risk, someone must sign for it and set a date to review it.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-1">1</a>,<a href="../../references/#ref-16">16</a>]. Related to: ISO 31000; ISO 23894; FAIR; NIST MANAGE.</li>
+</ul>
+<p><a id="b9-09"></a></p>
+<h3 id="b9-09--optimal-automation-ratio">B9-09 · Optimal Automation Ratio<a class="headerlink" href="#b9-09--optimal-automation-ratio" title="Permanent link">&para;</a></h3>
+<p><strong>How much should we automate?</strong></p>
+<p>It is the level of automation that gives the greatest value while respecting your limits, for each type of task. It is calculated rather than observed. See <a href="../../allocation-optimization/">allocation optimization</a>.</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(x^* = \arg\max_x\; \mathbb{E}\big[\text{discounted value}(x)\big]\)</span>, subject to constraints; report by stratum.</li>
+<li><strong>How to measure it:</strong> Use a calibrated model, scenarios and tests. Review quarterly.</li>
+<li><strong>How to read it:</strong> If you have no data, use simple rules and ranges. A figure like "73.4%" with nothing behind it gives a false sense of precision.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-1">1</a>,<a href="../../references/#ref-16">16</a>]. Related to: NIST MANAGE 2; ISO 23894; original proposal.</li>
+</ul>
+<p><a id="b9-10"></a></p>
+<h3 id="b9-10--human-challenge-effectiveness">B9-10 · Human Challenge Effectiveness<a class="headerlink" href="#b9-10--human-challenge-effectiveness" title="Permanent link">&para;</a></h3>
+<p><strong>Do people notice when AI is wrong?</strong></p>
+<p>Mix incorrect recommendations with correct ones, without saying which is which. Measure two things: how many errors are detected, and how many correct answers are rejected by mistake. If there are 10 errors and 7 are found, detection is 70%. In the formula, <em>TP</em> are errors detected, <em>FN</em> errors missed, <em>FP</em> correct answers rejected and <em>TN</em> correct answers accepted.</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(\dfrac{TP}{TP + FN}\)</span> (detection) for seeded incorrect recommendations; <span class="arithmatex">\(\dfrac{FP}{FP + TN}\)</span> (false alarms) reported separately.</li>
+<li><strong>How to measure it:</strong> Run blind exercises and ask people to give their reasons. Do it quarterly.</li>
+<li><strong>How to read it:</strong> You want high detection <em>and</em> few false alarms. Someone who rejects everything finds all the errors, but is of little help. The number of objections proves nothing.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-10">10</a>,<a href="../../references/#ref-17">17</a>]. Related to: GOVERN 4; MEASURE 3.3; AI Act art. 14.</li>
+</ul>
+<p><a id="b9-11"></a></p>
+<h3 id="b9-11--human-override-authority">B9-11 · Human Override Authority<a class="headerlink" href="#b9-11--human-override-authority" title="Permanent link">&para;</a></h3>
+<p><strong>Can people really stop or correct the AI in time?</strong></p>
+<p>Of the critical situations that require intervention, in how many does someone act correctly and in time?</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(100 \times \dfrac{\text{critical scenarios with correct and timely intervention}}{\text{scenarios requiring it}}\)</span></li>
+<li><strong>How to measure it:</strong> Practise stopping, undoing and containing. Check permissions and times. Do it quarterly.</li>
+<li><strong>How to read it:</strong> Higher is better. Having the authority on paper is worth nothing if you lack the access or the time. For actions that cannot be undone, prevention has to come first.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-10">10</a>]. Related to: GOVERN 3.2; AI Act art. 14; NIST MANAGE.</li>
+</ul>
+<p><a id="b9-12"></a></p>
+<h3 id="b9-12--risk-escalation-effectiveness">B9-12 · Risk Escalation Effectiveness<a class="headerlink" href="#b9-12--risk-escalation-effectiveness" title="Permanent link">&para;</a></h3>
+<p><strong>When someone raises a justified concern, does anything happen?</strong></p>
+<p>Of the justified warnings, how many received an appropriate response in time?</p>
+<ul>
+<li><strong>Calculation:</strong> <span class="arithmatex">\(100 \times \dfrac{\text{justified alerts with appropriate response within deadline}}{\text{valid justified alerts}}\)</span></li>
+<li><strong>How to measure it:</strong> Practise raising a concern, deciding and following up. Review quarterly.</li>
+<li><strong>How to read it:</strong> Higher is better. A good response is not always "stop". It may be a well-reasoned decision to accept the risk. Protect the person who raised the warning.</li>
+<li><strong>Sources:</strong> builds on [<a href="../../references/#ref-17">17</a>]. Related to: GOVERN 2.1, 4; ISO 42001; IIA.</li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../b8/" class="md-footer__link md-footer__link--prev" aria-label="Previous: B8 · Economic risk">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                B8 · Economic risk
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../exp/" class="md-footer__link md-footer__link--next" aria-label="Next: EXP · Experimental metric">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                EXP · Experimental metric
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Antonio García. All rights reserved.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.footer", "navigation.top", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/katex/katex.min.js"></script>
+      
+        <script src="../../assets/site.js"></script>
+      
+    
+  </body>
+</html>

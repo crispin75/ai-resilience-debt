@@ -1,0 +1,2370 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="This page explains how AI Resilience Debt builds up, which nine areas to look at, and what to change in everyday work: who does which tasks, how people keep learning, and how to make sure that human…">
+      
+      
+        <meta name="author" content="Antonio García">
+      
+      
+        <link rel="canonical" href="https://crispin75.github.io/ai-resilience-debt/framework/">
+      
+      
+        <link rel="prev" href="../case-studies/">
+      
+      
+        <link rel="next" href="../glossary/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+  <title>The framework | AI Resilience Debt</title>
+
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/katex/katex.min.css">
+    
+      <link rel="stylesheet" href="../assets/site.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="The AI Resilience Debt Manifesto">
+  <meta property="og:title" content="The framework">
+  <meta property="og:description" content="This page explains how AI Resilience Debt builds up, which nine areas to look at, and what to change in everyday work: who does which tasks, how people keep learning, and how to make sure that human…">
+  <meta property="og:url" content="https://crispin75.github.io/ai-resilience-debt/framework/">
+  
+  
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#the-framework" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="The AI Resilience Debt Manifesto" class="md-header__button md-logo" aria-label="The AI Resilience Debt Manifesto" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m10 17-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9m-6-8L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            The AI Resilience Debt Manifesto
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The framework
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="teal"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="teal"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/crispin75/ai-resilience-debt" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="The AI Resilience Debt Manifesto" class="md-nav__button md-logo" aria-label="The AI Resilience Debt Manifesto" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m10 17-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9m-6-8L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></svg>
+
+    </a>
+    The AI Resilience Debt Manifesto
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/crispin75/ai-resilience-debt" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Understand
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Understand
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manifesto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The manifesto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../case-studies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Case studies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The framework
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The framework
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#nine-areas-to-look-at" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nine areas to look at
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Nine areas to look at">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#another-way-to-see-it-four-things-to-preserve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Another way to see it: four things to preserve
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-debt-builds-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the debt builds up
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How the debt builds up">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#think-of-a-bathtub" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Think of a bathtub
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-it-into-the-way-you-already-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting it into the way you already work
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fitting it into the way you already work">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#do-we-have-to-understand-all-the-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Do we have to understand all the code?"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sharing-work-between-people-and-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sharing work between people and AI
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sharing work between people and AI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#an-illustrative-starting-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        An illustrative starting point
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#four-ways-of-working" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Four ways of working
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#choosing-a-good-sample" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing a good sample
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#helping-people-learn-and-grow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Helping people learn and grow
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Helping people learn and grow">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-do-senior-people-come-from" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where do senior people come from?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-succession-plan-worth-having" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A succession plan worth having
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-if-nobody-is-replaced" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens if nobody is replaced
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#making-human-oversight-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Making human oversight real
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Making human oversight real">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#when-it-cannot-be-undone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When it cannot be undone
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#expectations-people-and-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Expectations, people and time
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Expectations, people and time">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-productivity-ratchet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The productivity ratchet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-people-experience-the-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How people experience the change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#two-horizons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two horizons
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assess
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Assess
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../risk-analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Risk analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resilience-testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human Resilience Tests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../economic-model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Economic model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metrics
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Metrics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to use the metrics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B1 · Knowledge
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B2 · Skills and renewal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B3 · Motivation and people
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B4 · Productivity and quality
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B5 · Operational resilience
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B6 · Customers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B7 · Competitiveness
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B8 · Economic risk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/b9/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    B9 · Governance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../metrics/exp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EXP · Experimental metric
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apply
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Apply
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../implementation-playbook/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    90-day playbook
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../allocation-optimization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sharing work with AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index-calibration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The ARDI index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../diagnostic-tooling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tools and data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../adoption/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adoption and investment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Look up
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Look up
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../standards-crosswalk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Standards and laws
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../references/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    References
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#nine-areas-to-look-at" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nine areas to look at
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Nine areas to look at">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#another-way-to-see-it-four-things-to-preserve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Another way to see it: four things to preserve
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-debt-builds-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How the debt builds up
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How the debt builds up">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#think-of-a-bathtub" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Think of a bathtub
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-it-into-the-way-you-already-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting it into the way you already work
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fitting it into the way you already work">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#do-we-have-to-understand-all-the-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Do we have to understand all the code?"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sharing-work-between-people-and-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sharing work between people and AI
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sharing work between people and AI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#an-illustrative-starting-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        An illustrative starting point
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#four-ways-of-working" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Four ways of working
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#choosing-a-good-sample" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing a good sample
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#helping-people-learn-and-grow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Helping people learn and grow
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Helping people learn and grow">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-do-senior-people-come-from" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where do senior people come from?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-succession-plan-worth-having" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A succession plan worth having
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-if-nobody-is-replaced" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens if nobody is replaced
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#making-human-oversight-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Making human oversight real
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Making human oversight real">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#when-it-cannot-be-undone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When it cannot be undone
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#expectations-people-and-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Expectations, people and time
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Expectations, people and time">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-productivity-ratchet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The productivity ratchet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-people-experience-the-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How people experience the change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#two-horizons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two horizons
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="the-framework">The framework<a class="headerlink" href="#the-framework" title="Permanent link">&para;</a></h1>
+<p><strong>In short:</strong> this page explains how AI Resilience Debt builds up, which nine areas to look at, and what to change in everyday work: who does which tasks, how people keep learning, and how to make sure that human oversight is real and not just a signature.</p>
+<h2 id="nine-areas-to-look-at">Nine areas to look at<a class="headerlink" href="#nine-areas-to-look-at" title="Permanent link">&para;</a></h2>
+<p>The debt can appear in very different places, so we group them into nine areas, called <em>blocks</em>. Each has its own set of <a href="../metrics/">metrics</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>The question behind it</th>
+<th>Metrics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../metrics/b1/">B1 · Knowledge</a></td>
+<td>Do we still understand our own systems and decisions?</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="../metrics/b2/">B2 · Skills and renewal</a></td>
+<td>Can our people still do the work, and are new experts being formed?</td>
+<td>11</td>
+</tr>
+<tr>
+<td><a href="../metrics/b3/">B3 · Motivation and people</a></td>
+<td>How would people cope with a change in how they use AI?</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="../metrics/b4/">B4 · Productivity and quality</a></td>
+<td>How much of our output and quality depends on AI?</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="../metrics/b5/">B5 · Operational resilience</a></td>
+<td>Could we keep going, and recover, if AI failed?</td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="../metrics/b6/">B6 · Customers</a></td>
+<td>What do customers now expect, and could we still deliver it?</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="../metrics/b7/">B7 · Competitiveness</a></td>
+<td>How would we compare with our competitors in a disruption?</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="../metrics/b8/">B8 · Economic risk</a></td>
+<td>What could it cost us, and could we afford it?</td>
+<td>10</td>
+</tr>
+<tr>
+<td><a href="../metrics/b9/">B9 · Governance</a></td>
+<td>Is someone really in control, and is the debt growing or shrinking?</td>
+<td>12</td>
+</tr>
+</tbody>
+</table>
+<p>That makes 69 proposed metrics, plus <a href="../metrics/exp/">one experimental metric</a>. <strong>You are not expected to use them all.</strong> Choose the few that match your risks.</p>
+<p>The areas overlap, because one cause can show up in several of them. If an expert leaves, it affects knowledge, recovery time and cost at once. That is useful for understanding a problem, but when you add up money, count each loss only once.</p>
+<h3 id="another-way-to-see-it-four-things-to-preserve">Another way to see it: four things to preserve<a class="headerlink" href="#another-way-to-see-it-four-things-to-preserve" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>What we know:</strong> our understanding of systems, processes and decisions.</li>
+<li><strong>What we can do:</strong> the skills to act on that knowledge.</li>
+<li><strong>How we renew it:</strong> the ways people learn and pass knowledge on.</li>
+<li><strong>How we use it:</strong> the real ability to question, decide and intervene.</li>
+</ol>
+<p>The first two are the easiest to notice. The last two are the easiest to lose without noticing.</p>
+<h2 id="how-the-debt-builds-up">How the debt builds up<a class="headerlink" href="#how-the-debt-builds-up" title="Permanent link">&para;</a></h2>
+<p>Adopting AI changes two things at once: <strong>what you are able to do yourself</strong> and <strong>what the business asks of you</strong>. Those changes can be good. AI can free time for learning and improve quality. The trouble starts when your own capability shrinks while demand grows.</p>
+<p>There are six typical paths:</p>
+<table>
+<thead>
+<tr>
+<th>What happens</th>
+<th>How it works</th>
+<th>An early sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The system outgrows our understanding</strong></td>
+<td>AI produces new material faster than people can absorb it.</td>
+<td>Knowledge grows more slowly than it needs to (<a href="../metrics/b1/#b1-05">B1-05</a>), or coverage falls (<a href="../metrics/b1/#b1-01">B1-01</a>).</td>
+</tr>
+<tr>
+<td><strong>People stop learning</strong></td>
+<td>The tasks that used to train beginners go to AI.</td>
+<td>Less hands-on experience, mentoring and transfer (<a href="../metrics/b2/#b2-09">B2-09</a>, <a href="../metrics/b2/#b2-10">B2-10</a>, <a href="../metrics/b2/#b2-11">B2-11</a>), long before experts run short (<a href="../metrics/b2/#b2-08">B2-08</a>).</td>
+</tr>
+<tr>
+<td><strong>Oversight becomes a formality</strong></td>
+<td>There is more to review, but not more time or authority to review it.</td>
+<td>A shortage of review hours (<a href="../metrics/b4/#b4-05">B4-05</a>), or weak results in <a href="../metrics/b9/#b9-10">B9-10</a>, <a href="../metrics/b9/#b9-11">B9-11</a> and <a href="../metrics/b9/#b9-12">B9-12</a>.</td>
+</tr>
+<tr>
+<td><strong>Promises rise to match AI speed</strong></td>
+<td>The new pace becomes the normal target in budgets and contracts.</td>
+<td>Commitments above what you could sustain without AI (<a href="../metrics/b4/#b4-06">B4-06</a>, <a href="../metrics/b5/#b5-03">B5-03</a>).</td>
+</tr>
+<tr>
+<td><strong>Going back is painful</strong></td>
+<td>Resuming old tasks requires retraining and is discouraging.</td>
+<td>Long recovery times, cost, lower motivation (<a href="../metrics/b2/#b2-04">B2-04</a>, <a href="../metrics/b2/#b2-05">B2-05</a>, <a href="../metrics/b3/#b3-01">B3-01</a>, <a href="../metrics/b3/#b3-05">B3-05</a>).</td>
+</tr>
+<tr>
+<td><strong>It finally hits the business</strong></td>
+<td>A failure or restriction turns the hidden gap into real losses.</td>
+<td>Effects on <a href="../metrics/b6/">customers</a>, <a href="../metrics/b7/">market</a> and <a href="../metrics/b8/">money</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>These are roughly in the order in which you could notice them. By the last one, the debt is expensive to fix. That is why the early signs matter.</p>
+<h3 id="think-of-a-bathtub">Think of a bathtub<a class="headerlink" href="#think-of-a-bathtub" title="Permanent link">&para;</a></h3>
+<p>The amount of debt at any moment is like the water in a bathtub. New gaps pour water in, and closing gaps drains it. What matters is not only the level, but whether it is rising.</p>
+<div class="arithmatex">\[
+\text{gaps next period} = \text{gaps now} + \text{new gaps} + \text{gaps that got worse} - \text{gaps we have verifiably closed}
+\]</div>
+<p>You may also decide to raise your targets, or to include more systems. Record that separately, so that a change in the rules is not mistaken for a change in reality. And only add gaps together if they are measured in the same unit, or if you have converted them into the cost of fixing them.</p>
+<p>Skills work the same way:</p>
+<div class="arithmatex">\[
+\text{skills next period} = \text{skills now} + \text{learning} + \text{transfer} + \text{hiring} - \text{forgetting} - \text{departures}
+\]</div>
+<p><em>Transfer</em> means that one person teaches another. It creates no new knowledge, but it does protect the organization, because more people can now do the job. How strong each of these effects is must be measured in your own organization. There are no universal numbers.</p>
+<p><strong>We are not claiming that AI necessarily causes more mistakes.</strong> The point is that <em>any</em> mistake becomes more dangerous when an organization takes longer to notice it, contain it and recover.</p>
+<h2 id="fitting-it-into-the-way-you-already-work">Fitting it into the way you already work<a class="headerlink" href="#fitting-it-into-the-way-you-already-work" title="Permanent link">&para;</a></h2>
+<p>You do not need a new department or a parallel process. This framework is an extra layer on top of how you already develop software, run services or manage projects. It started in software engineering, but it also applies to bids, legal work, financial services, customer support and other knowledge-based work.</p>
+<table>
+<thead>
+<tr>
+<th>When you are…</th>
+<th>Add this</th>
+<th>What you should be able to show</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Planning</strong></td>
+<td>List the important components, risks, dependencies and skills.</td>
+<td>A simple map of who knows what, and what is critical.</td>
+</tr>
+<tr>
+<td><strong>Assigning work</strong></td>
+<td>Decide who leads each task: AI, a person, or someone learning. Reserve time for review.</td>
+<td>Who led, who is responsible, and why.</td>
+</tr>
+<tr>
+<td><strong>Designing</strong></td>
+<td>Make sure several experienced people can reason about the important decisions.</td>
+<td>A short record of the decision, the options considered and the reasons.</td>
+</tr>
+<tr>
+<td><strong>Building</strong></td>
+<td>Use AI to go faster, and keep some representative work in human hands.</td>
+<td>The result, who took part and who reviewed it.</td>
+</tr>
+<tr>
+<td><strong>Checking</strong></td>
+<td>Run your usual tests, plus an independent check when the risk justifies it.</td>
+<td>Test results and a competent review.</td>
+</tr>
+<tr>
+<td><strong>Operating</strong></td>
+<td>Prepare alternatives, decide who can stop the system, and practise.</td>
+<td>Results and timings of the exercises.</td>
+</tr>
+<tr>
+<td><strong>Reviewing</strong></td>
+<td>Look at the gaps again and adjust work and training.</td>
+<td>An updated list of gaps, actions and repeated tests.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="do-we-have-to-understand-all-the-code">"Do we have to understand all the code?"<a class="headerlink" href="#do-we-have-to-understand-all-the-code" title="Permanent link">&para;</a></h3>
+<p>As an organization, yes. As an individual, no.</p>
+<p>It means that <strong>no critical part is a mystery to everyone</strong>, and that more than one person understands the parts that matter most. Nobody has to memorize every line. But several senior people should be able to explain how the whole thing fits together, why the main decisions were made, and what might break if something changed.</p>
+<h2 id="sharing-work-between-people-and-ai">Sharing work between people and AI<a class="headerlink" href="#sharing-work-between-people-and-ai" title="Permanent link">&para;</a></h2>
+<p>If AI does all the ordinary work, people lose practice. If people keep only the cases that AI cannot solve, they face the hardest problems without the everyday experience needed to solve them.</p>
+<p>So the advice is to <strong>keep a varied sample of real work in human hands</strong>: some easy, some medium, some hard. It is like a pilot who normally uses the autopilot but still flies manually from time to time. The purpose is to keep skills alive and be ready for problems. It is not a quota to protect jobs.</p>
+<h3 id="an-illustrative-starting-point">An illustrative starting point<a class="headerlink" href="#an-illustrative-starting-point" title="Permanent link">&para;</a></h3>
+<p>This table shows what share of work people might lead, by type and size of task.</p>
+<table>
+<thead>
+<tr>
+<th>Type of task</th>
+<th>Small</th>
+<th>Medium</th>
+<th>Large</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New features</td>
+<td>10%</td>
+<td>15%</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Fixing bugs</td>
+<td>15%</td>
+<td>20%</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>Improving existing code</td>
+<td>10%</td>
+<td>20%</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>Connecting systems</td>
+<td>10%</td>
+<td>20%</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>Security</td>
+<td>20%</td>
+<td>30%</td>
+<td>40%</td>
+</tr>
+<tr>
+<td>Performance</td>
+<td>15%</td>
+<td>25%</td>
+<td>35%</td>
+</tr>
+<tr>
+<td>Architecture</td>
+<td>30%</td>
+<td>50%</td>
+<td>80%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Do not copy these numbers.</strong> They come from early drafts, not from experiments. They only illustrate a pattern: the larger and more far-reaching the task, the more human involvement it may deserve. Adjust them to your field, the difficulty of the work and what is at stake.</p>
+<h3 id="four-ways-of-working">Four ways of working<a class="headerlink" href="#four-ways-of-working" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>AI leads.</strong> AI does most of the work, and a person is responsible for the result.</li>
+<li><strong>A person leads.</strong> The person defines the problem, reasons and decides. AI helps within limits.</li>
+<li><strong>Guided learning.</strong> Someone less experienced does the work and explains it, supported by an expert.</li>
+<li><strong>Independent test.</strong> The AI being evaluated is put aside for a while, to see what people can do without it. This is an occasional exercise. It does not mean banning AI from normal work.</li>
+</ul>
+<h3 id="choosing-a-good-sample">Choosing a good sample<a class="headerlink" href="#choosing-a-good-sample" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Group similar tasks</strong> by area, type, size, difficulty and importance, and make sure people practise in every group that matters.</li>
+<li><strong>Use simulations</strong> for situations that are rare but serious. You cannot wait for a real disaster in order to practise.</li>
+<li><strong>Assign tasks for a reason:</strong> who needs to learn or refresh this, and who can support them?</li>
+<li><strong>Measure effort in hours, or something equivalent,</strong> not in number of tickets. Ten tiny tasks are not worth the same as one large one.</li>
+<li><strong>Review the split</strong> when the technology changes or people leave.</li>
+</ul>
+<p>To calculate the split more formally, see <a href="../allocation-optimization/">allocation optimization</a>.</p>
+<h2 id="helping-people-learn-and-grow">Helping people learn and grow<a class="headerlink" href="#helping-people-learn-and-grow" title="Permanent link">&para;</a></h2>
+<h3 id="where-do-senior-people-come-from">Where do senior people come from?<a class="headerlink" href="#where-do-senior-people-come-from" title="Permanent link">&para;</a></h3>
+<p>They come from junior people who had the chance to do real work, get it wrong safely, and receive guidance. If those opportunities vanish, no hiring plan will fully make up for it.</p>
+<p>Make a list of the <strong>experiences</strong> each role needs: working on an unclear problem, diagnosing a failure, designing something, handling an incident, making an architectural decision, talking to users. Then check that people are really getting them. Learners should perform the task, watch others, receive feedback and finally show that they can do it alone.</p>
+<p>Documents and AI assistants help, but they do not guarantee that this kind of practical knowledge is passed on [<a href="../references/#ref-4">4</a>,<a href="../references/#ref-13">13</a>,<a href="../references/#ref-14">14</a>,<a href="../references/#ref-25">25</a>].</p>
+<h3 id="a-succession-plan-worth-having">A succession plan worth having<a class="headerlink" href="#a-succession-plan-worth-having" title="Permanent link">&para;</a></h3>
+<p>It answers five questions:</p>
+<ol>
+<li>For each critical part, who is the expert and who could replace them?</li>
+<li>What must a person be able to <em>do</em> to count as junior, intermediate or senior? (Years in the job are not enough.)</li>
+<li>How long does it take to get there?</li>
+<li>How much time do our experts really have for teaching?</li>
+<li>Who is likely to leave, and when?</li>
+</ol>
+<p>Mentoring is work. Give it time in the schedule, and recognize it.</p>
+<h3 id="what-happens-if-nobody-is-replaced">What happens if nobody is replaced<a class="headerlink" href="#what-happens-if-nobody-is-replaced" title="Permanent link">&para;</a></h3>
+<p>Take 100 senior professionals, and suppose 10% leave each year.</p>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>0</th>
+<th>2</th>
+<th>4</th>
+<th>6</th>
+<th>8</th>
+<th>10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nobody replaces them</td>
+<td>100</td>
+<td>81</td>
+<td>66</td>
+<td>53</td>
+<td>43</td>
+<td>35</td>
+</tr>
+<tr>
+<td>Ten new seniors each year</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+<td>100</td>
+</tr>
+</tbody>
+</table>
+<p>Without replacement, only about <strong>35 remain after ten years</strong>, following <span class="arithmatex">\(S(t) = 100 \times 0.9^{t}\)</span>. The model is deliberately simple. Real life is harder, because training someone takes years: you have to start long before the gap appears.</p>
+<h2 id="making-human-oversight-real">Making human oversight real<a class="headerlink" href="#making-human-oversight-real" title="Permanent link">&para;</a></h2>
+<p>"There is a human in the loop" sounds reassuring. But a person who has 300 results to approve before lunch, no permission to stop the process, and a boss who dislikes delays, is not really overseeing anything.</p>
+<p>Real oversight needs <strong>knowledge, time, permission and safety</strong>. <em>Safety</em> here means being able to disagree without fear of consequences. There should be a clear way to raise a concern, protection for those who do, and a record of how it was resolved. Do not reward people for the <em>number</em> of objections they make, and do not punish a well-argued disagreement [<a href="../references/#ref-17">17</a>,<a href="../references/#ref-26">26</a>,<a href="../references/#ref-27">27</a>].</p>
+<p>Someone overseeing AI should be able to do five things:</p>
+<table>
+<thead>
+<tr>
+<th>Ability</th>
+<th>What it looks like in practice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Detect</strong></td>
+<td>Spot the wrong results in a mixture of right and wrong ones.</td>
+</tr>
+<tr>
+<td><strong>Challenge</strong></td>
+<td>Explain with evidence why something is wrong, not just "I would do it differently".</td>
+</tr>
+<tr>
+<td><strong>Intervene</strong></td>
+<td>Stop, change, contain or undo it before serious harm is done.</td>
+</tr>
+<tr>
+<td><strong>Escalate</strong></td>
+<td>Get a decision from the right person in time.</td>
+</tr>
+<tr>
+<td><strong>Learn</strong></td>
+<td>Improve the controls, share the lesson and test again.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="when-it-cannot-be-undone">When it cannot be undone<a class="headerlink" href="#when-it-cannot-be-undone" title="Permanent link">&para;</a></h3>
+<p>Some AI systems do not just suggest: they <em>act</em>. They send payments, delete data or change settings. If an action cannot be reversed, a person checking afterwards arrives too late.</p>
+<p>In those cases, put the protection <strong>before</strong> the action: limit what the system is allowed to do, separate responsibilities, make its activity visible, and add independent technical safeguards as well as human ones.</p>
+<h2 id="expectations-people-and-time">Expectations, people and time<a class="headerlink" href="#expectations-people-and-time" title="Permanent link">&para;</a></h2>
+<h3 id="the-productivity-ratchet">The productivity ratchet<a class="headerlink" href="#the-productivity-ratchet" title="Permanent link">&para;</a></h3>
+<p>A ratchet is a tool that turns in only one direction. Productivity expectations behave in a similar way.</p>
+<p>AI makes a team faster. The new speed goes into the targets, then the budget, then the customer contract. Soon nobody remembers that it was ever extraordinary. The team may still have all its old skills and yet be unable to meet its commitments without AI. The <a href="../case-studies/#a-worked-example-the-office-that-writes-bids">bid office example</a> shows this with numbers.</p>
+<p>A disruption may affect your whole industry, but not everyone will cope equally well. The organizations that adapt fastest may win the customers that others cannot serve. Preparation therefore avoids losses, and can also create opportunities.</p>
+<h3 id="how-people-experience-the-change">How people experience the change<a class="headerlink" href="#how-people-experience-the-change" title="Permanent link">&para;</a></h3>
+<p>Experiments suggest that when people go back from working with AI to working alone, their motivation may fall and their boredom may rise [<a href="../references/#ref-6">6</a>]. These are short-term results and do not prove a lasting effect on organizations. Still, it is wise to ask people how they feel, plan the workload and explain what is going on.</p>
+<p>Customers adapt too. We judge a service by comparing it with what we <em>expected</em> [<a href="../references/#ref-15">15</a>]. If AI has raised those expectations, a service that is still better than it was three years ago can feel like a disappointment.</p>
+<h3 id="two-horizons">Two horizons<a class="headerlink" href="#two-horizons" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>In 90 days,</strong> find where automation brings the most value, measure results, test a few things and show something concrete. The <a href="../implementation-playbook/">implementation playbook</a> explains how.</li>
+<li><strong>In three to five years,</strong> look at whether you can still innovate, work autonomously, recover from problems and develop talent.</li>
+</ul>
+<p>When everyone has access to similar tools [<a href="../references/#ref-8">8</a>], the tools stop being an advantage. The difference will be who can keep adapting.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../case-studies/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Case studies">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Case studies
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../glossary/" class="md-footer__link md-footer__link--next" aria-label="Next: Glossary">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Glossary
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Antonio García. All rights reserved.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.footer", "navigation.top", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/katex/katex.min.js"></script>
+      
+        <script src="../assets/site.js"></script>
+      
+    
+  </body>
+</html>

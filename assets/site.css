@@ -1,0 +1,10 @@
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: #12372a;
+  --md-primary-fg-color--light: #1f6b4f;
+  --md-primary-fg-color--dark: #0b241b;
+  --md-typeset-a-color: #1f6b4f;
+}
+[data-md-color-scheme="slate"][data-md-color-primary="custom"] { --md-typeset-a-color: #7fcca9; }
+.md-typeset { font-size: 0.82rem; }
+.md-typeset .arithmatex { overflow-x: auto; overflow-y: hidden; }
+.md-typeset span.arithmatex { overflow: visible; }
