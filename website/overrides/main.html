@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block htmltitle %}
+  <title>{% if not page %}Page not found | AI Resilience Debt{% elif page.is_homepage %}AI Resilience Debt: a manifesto for using AI without losing control{% else %}{{ page.title | striptags }} | AI Resilience Debt{% endif %}</title>
+{% endblock %}
+{% block extrahead %}
+  {% if page %}
+  <meta property="og:type" content="{{ 'website' if page.is_homepage else 'article' }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ config.site_name if page.is_homepage else page.title | striptags }}">
+  <meta property="og:description" content="{{ page.meta.description | e }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  {% if page.is_homepage %}
+  <script type="application/ld+json">
+  {{ {"@context": "https://schema.org", "@type": "CreativeWork", "name": config.site_name, "alternateName": "AI Resilience Debt", "description": page.meta.description, "url": config.site_url, "inLanguage": "en", "datePublished": "2026-12-23", "author": {"@type": "Person", "name": "Antonio García"}, "identifier": "https://doi.org/10.5281/zenodo.25483352", "sameAs": ["https://doi.org/10.5281/zenodo.25483352", "https://github.com/crispin75/ai-resilience-debt"]} | tojson }}
+  </script>
+  {% endif %}
+  {% endif %}
+{% endblock %}

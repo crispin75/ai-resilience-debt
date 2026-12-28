@@ -1,0 +1,4 @@
+website/_src/
+website/_site/
+website/.cache/
+__pycache__/
